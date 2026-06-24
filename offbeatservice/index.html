@@ -1,0 +1,1241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OffBeat Service — Insurance, but in plain English.</title>
+<meta name="description" content="Insurance education for everyday people. We help you understand your policy, prepare for claims, and learn about your options. Based in Maharashtra. Available in English, Hindi, and Marathi.">
+<meta name="theme-color" content="#163A5E">
+<link rel="icon" href="assets/logo-mark.svg">
+<link rel="stylesheet" href="colors_and_type.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============================ HEADER ============================ -->
+<header class="site">
+  <div class="container">
+    <a href="#home" class="logo-link" data-route="home"><img src="assets/logo.svg" alt="OffBeat Service"></a>
+    <nav>
+      <a href="#about" data-route="about" data-i18n="nav.about">About</a>
+      <a href="#vision" data-route="vision" data-i18n="nav.vision">Vision</a>
+      <a href="#services" data-route="services" data-i18n="nav.services">Services</a>
+      <a href="#problems" data-route="problems" data-i18n="nav.problems">Real Problems</a>
+      <a href="#faqs" data-route="faqs" data-i18n="nav.faqs">Insurance FAQs</a>
+      <a href="#views" data-route="views" data-i18n="nav.views">Customer Views</a>
+    </nav>
+    <div class="spacer"></div>
+    <span class="lang-badge sm" aria-label="Language selector">
+      <span class="l active" data-lang="en">EN</span><span class="sep">|</span>
+      <span class="l" data-lang="hi">HI</span><span class="sep">|</span>
+      <span class="l" data-lang="mr">MR</span>
+    </span>
+    <a class="btn btn-primary btn-sm btn-cta" href="#contact" data-route="contact">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span data-i18n="cta.talk">Talk to a human</span>
+    </a>
+    <button class="burger" aria-label="open menu" data-action="open-menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#163A5E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- ============================ MOBILE MENU ============================ -->
+<div class="mobile-menu">
+  <div class="top">
+    <img src="assets/logo.svg" alt="" style="height: 26px;">
+    <button aria-label="close" style="border:0;background:transparent;padding:8px;cursor:pointer" data-action="close-menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#163A5E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+  </div>
+  <div class="links">
+    <a href="#about" data-route="about" data-i18n="nav.about">About</a>
+    <a href="#vision" data-route="vision" data-i18n="nav.vision">Vision</a>
+    <a href="#services" data-route="services" data-i18n="nav.services">Services</a>
+    <a href="#problems" data-route="problems" data-i18n="nav.problems">Real Problems</a>
+    <a href="#faqs" data-route="faqs" data-i18n="nav.faqs">Insurance FAQs</a>
+    <a href="#views" data-route="views" data-i18n="nav.views">Customer Views</a>
+    <a href="#contact" data-route="contact" data-i18n="nav.contact">Contact</a>
+  </div>
+  <div class="tail">
+    <span class="lang-badge">
+      <span class="l active" data-lang="en">EN</span><span class="sep">|</span>
+      <span class="l" data-lang="hi">HI</span><span class="sep">|</span>
+      <span class="l" data-lang="mr">MR</span>
+    </span>
+    <a class="btn btn-primary btn-lg" href="#contact" data-route="contact" style="justify-content: center;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span data-i18n="cta.talk">Talk to a human</span>
+    </a>
+  </div>
+</div>
+
+<main>
+
+<!-- ================================================== HOME ================================================== -->
+<section class="page active" id="home">
+
+  <section class="hero">
+    <div class="container">
+      <div class="row">
+        <div class="copy">
+          <h1><span data-i18n="home.hero.h1.a">Insurance, but</span><br><span class="accent" data-i18n="home.hero.h1.b">in plain English</span>.</h1>
+          <p class="lead" data-i18n="home.hero.lead">We help you understand your policy, prepare for claims, and learn what the fine print really means. Independent. No sales pressure. Education first. Available in English, Hindi, and Marathi.</p>
+          <div style="display:flex; flex-wrap:wrap; gap:12px; margin-top:4px;">
+            <a href="#contact" data-route="contact" class="btn btn-primary btn-lg">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span data-i18n="cta.talk">Talk to a human</span>
+            </a>
+            <a href="#services" data-route="services" class="btn btn-secondary btn-lg">
+              <span data-i18n="home.cta.see">See how we help</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+          <div class="pills">
+            <span class="pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+              <span data-i18n="home.trust.1">Insurance educators, not agents</span>
+            </span>
+            <span class="pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+              <span data-i18n="home.trust.2">No commission · only your fees</span>
+            </span>
+            <span class="pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+              <span data-i18n="home.trust.3">Based in Maharashtra</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-card-stack">
+          <div class="hero-card-policy">
+            <div class="eyebrow-lite" data-i18n="home.hero.card.label">Your policy says</div>
+            <div class="body" data-i18n="home.hero.card.body">&ldquo;The Insured shall intimate the Insurer of any loss or damage within seven (7) days of occurrence, failing which the claim may be repudiated.&rdquo;</div>
+            <div style="flex:1"></div>
+            <div class="meta" data-i18n="home.hero.card.meta">page 14 of 32 · Motor TP, clause 4.2</div>
+          </div>
+          <div class="hero-card-plain">
+            <span class="chip" data-i18n="home.hero.plain.label">In plain English</span>
+            <div class="msg" data-i18n="home.hero.plain.msg">Tell your insurance company within a week. Even a WhatsApp message counts.</div>
+          </div>
+          <div class="hero-badge">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2E9E66" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.5 3.5L7 8l3.5 1.5L12 13l1.5-3.5L17 8l-3.5-1.5z"/><path d="M18 14l-.5 1.5L16 16l1.5.5.5 1.5.5-1.5 1.5-.5-1.5-.5z"/><path d="M6 18l-.5 1.5L4 20l1.5.5.5 1.5.5-1.5L8 20l-1.5-.5z"/></svg>
+            <span data-i18n="home.hero.badge">Hundreds of policies explained</span>
+          </div>
+        </div>
+
+        <div class="hero-mobile-card">
+          <span class="chip" data-i18n="home.hero.plain.label">In plain English</span>
+          <div class="msg" data-i18n="home.hero.plain.msg">Tell your insurance company within a week. Even a WhatsApp message counts.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding: 32px 0 56px">
+    <div class="container" style="display:flex; flex-direction:column; gap:32px;">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="home.what.eyebrow">What we do</div>
+        <h2 class="title" data-i18n="home.what.title">Two sides of the same problem.</h2>
+        <p class="lead" data-i18n="home.what.lead">For policyholders, we make insurance easier to understand. For insurance companies, we make their communication clearer. Same skill, two audiences.</p>
+      </div>
+      <div class="grid-3">
+
+        <div class="service-card" data-route="services">
+          <div class="top">
+            <img src="assets/illus-selection.svg" alt="">
+            <span class="card-tag" data-i18n="tag.foryou">For you</span>
+          </div>
+          <h3 data-i18n="home.svc.compare.title">Plan comparison</h3>
+          <p data-i18n="home.svc.compare.body">Not sure which plan is right for you? We help you understand how different plans compare — what they cover, what they do not, and what matters for your situation. No sales. No commission.</p>
+          <a href="#services" data-route="services" class="more">
+            <span data-i18n="home.svc.compare.more">Learn how it works</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="service-card raised" data-route="services">
+          <div class="top">
+            <img src="assets/illus-claim.svg" alt="">
+            <span class="card-tag" data-i18n="tag.foryou">For you</span>
+          </div>
+          <h3 data-i18n="home.svc.claim.title">Claim guidance</h3>
+          <p data-i18n="home.svc.claim.body">Going through a claim? We walk you through every step — what documents you need, what the timeline looks like, and how to talk to your insurance company. Motor, Health, Marine, Property.</p>
+          <a href="#services" data-route="services" class="more">
+            <span data-i18n="home.svc.claim.more">See the process</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="service-card" data-route="services">
+          <div class="top">
+            <img src="assets/illus-b2b.svg" alt="">
+            <span class="card-tag alt" data-i18n="tag.forinsurers">For insurers</span>
+          </div>
+          <h3 data-i18n="home.svc.b2b.title">Content services for insurers</h3>
+          <p data-i18n="home.svc.b2b.body">We rewrite policy documents, emails, and customer journeys for insurance companies — so their customers actually understand what they are buying.</p>
+          <a href="#services" data-route="services" class="more">
+            <span data-i18n="home.svc.b2b.more">For insurance companies</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="container"><div class="wave"><svg viewBox="0 0 1200 24" preserveAspectRatio="none" fill="none"><path d="M0 12 Q 25 0, 50 12 T 100 12 T 150 12 T 200 12 T 250 12 T 300 12 T 350 12 T 400 12 T 450 12 T 500 12 T 550 12 T 600 12 T 650 12 T 700 12 T 750 12 T 800 12 T 850 12 T 900 12 T 950 12 T 1000 12 T 1050 12 T 1100 12 T 1150 12 T 1200 12" stroke="rgba(14,42,71,0.30)" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg></div></div>
+
+  <section style="padding: 48px 0">
+    <div class="container" style="display:flex; flex-direction:column; gap:40px;">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="home.jargon.eyebrow">In customer language</div>
+        <h2 class="title" data-i18n="home.jargon.title">This is what we mean by jargon-free.</h2>
+        <p class="lead" data-i18n="home.jargon.lead">Three lines from real policies. Same meaning. Different respect for your time.</p>
+      </div>
+      <div>
+        <div class="jargon-row">
+          <div class="from"><div class="label" data-i18n="jargon.label.policy">Policy says</div><div class="text" data-i18n="jargon.1.policy">&ldquo;The Insured shall intimate the Insurer of any loss or damage within seven (7) days of occurrence, failing which the claim may be repudiated.&rdquo;</div></div>
+          <div class="arrow"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2E9E66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+          <div class="to"><div class="label" data-i18n="jargon.label.plain">We mean</div><div class="text" data-i18n="jargon.1.plain">Tell your insurance company within a week. Even a WhatsApp message counts.</div></div>
+        </div>
+        <div class="jargon-row">
+          <div class="from"><div class="label" data-i18n="jargon.label.policy">Policy says</div><div class="text" data-i18n="jargon.2.policy">&ldquo;Sub-limits and co-payment shall apply on the sum insured for room rent, ICU charges, and ailment-specific procedures as specified in the policy schedule.&rdquo;</div></div>
+          <div class="arrow"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2E9E66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+          <div class="to"><div class="label" data-i18n="jargon.label.plain">We mean</div><div class="text" data-i18n="jargon.2.plain">Your hospital cover has limits on certain things like room charges and specific treatments. We list them all clearly on page one of your summary.</div></div>
+        </div>
+        <div class="jargon-row">
+          <div class="from"><div class="label" data-i18n="jargon.label.policy">Policy says</div><div class="text" data-i18n="jargon.3.policy">&ldquo;The grievance redressal mechanism may be invoked in accordance with the IRDAI regulations notified from time to time.&rdquo;</div></div>
+          <div class="arrow"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2E9E66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+          <div class="to"><div class="label" data-i18n="jargon.label.plain">We mean</div><div class="text" data-i18n="jargon.3.plain">If your claim is rejected or delayed, there is a proper process to raise a complaint. We show you exactly how to do it, step by step.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section sunken">
+    <div class="container" style="display:flex; flex-direction:column; gap:32px;">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="home.how.eyebrow">How it works</div>
+        <h2 class="title" data-i18n="home.how.title">No confusing forms. Just four simple steps.</h2>
+      </div>
+      <div>
+        <div class="step-row">
+          <div class="step-num">01</div>
+          <div class="step-body">
+            <h3 data-i18n="how.1.title">You message us.</h3>
+            <p data-i18n="how.1.body">WhatsApp, call, or the form on this website. Tell us which language you prefer. That is all we need to start.</p>
+          </div>
+          <div class="step-ico">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#163A5E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+        </div>
+        <div class="step-row">
+          <div class="step-num">02</div>
+          <div class="step-body">
+            <h3 data-i18n="how.2.title">We study your documents.</h3>
+            <p data-i18n="how.2.body">Send us your policy, claim documents, or hospital bill — whatever you have. We read it and translate the confusing parts into simple language.</p>
+          </div>
+          <div class="step-ico">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#163A5E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg>
+          </div>
+        </div>
+        <div class="step-row">
+          <div class="step-num">03</div>
+          <div class="step-body">
+            <h3 data-i18n="how.3.title">We guide you.</h3>
+            <p data-i18n="how.3.body">On a call or chat, we explain your options, help you prepare your documents, and tell you what to expect at each step.</p>
+          </div>
+          <div class="step-ico">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#163A5E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+          </div>
+        </div>
+        <div class="step-row">
+          <div class="step-num">04</div>
+          <div class="step-body">
+            <h3 data-i18n="how.4.title">You pay only when you are satisfied.</h3>
+            <p data-i18n="how.4.body">After we deliver your summary, guide, or comparison — then we send the invoice. No upfront payment. No surprises.</p>
+          </div>
+          <div class="step-ico">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#163A5E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container"><div class="wave"><svg viewBox="0 0 1200 24" preserveAspectRatio="none" fill="none"><path d="M0 12 Q 25 0, 50 12 T 100 12 T 150 12 T 200 12 T 250 12 T 300 12 T 350 12 T 400 12 T 450 12 T 500 12 T 550 12 T 600 12 T 650 12 T 700 12 T 750 12 T 800 12 T 850 12 T 900 12 T 950 12 T 1000 12 T 1050 12 T 1100 12 T 1150 12 T 1200 12" stroke="rgba(14,42,71,0.30)" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg></div></div>
+
+  <section style="padding: 44px 0">
+    <div class="container">
+      <div class="quote-block navy">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#2E9E66" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2H4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h2c0 4-2 6-3 6"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2h-4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h2c0 4-2 6-3 6"/></svg>
+        <blockquote data-i18n="home.testimonial">&ldquo;I was confused about my mother&rsquo;s hospital claim. Offbeat explained every step to me in Marathi — what documents I needed, what the timeline looks like, and what to say to the insurer. I felt prepared and confident.&rdquo;</blockquote>
+        <div class="quote-author">
+          <div class="avatar">AK</div>
+          <div>
+            <div class="quote-name" data-i18n="home.testimonial.name">Anand K.</div>
+            <div class="quote-role" data-i18n="home.testimonial.role">Pune · Health claim guidance</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding: 40px 0 56px">
+    <div class="container">
+      <div class="cta-band">
+        <div style="display:flex; flex-direction:column; gap:8px; max-width:560px;">
+          <h3 data-i18n="home.cta.title">Ready to understand your insurance?</h3>
+          <p data-i18n="home.cta.sub">A 20-minute call. In English, Hindi, or Marathi. Free first consultation.</p>
+        </div>
+        <a href="#contact" data-route="contact" class="btn btn-primary btn-lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span data-i18n="home.cta.btn">Book a call</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</section>
+
+<!-- ================================================== ABOUT ================================================== -->
+<section class="page" id="about">
+
+  <section style="padding: 36px 0 24px;">
+    <div class="container">
+      <div class="about-split">
+        <div class="copy">
+          <div class="eyebrow" data-i18n="about.eyebrow">About us</div>
+          <h1 data-i18n="about.h1">We make insurance easier to understand. That is the whole job.</h1>
+          <p data-i18n="about.p1">OffBeat Service is a small, independent platform based in Pune, Maharashtra. We started because we saw a simple problem: insurance documents are written in a language that most people do not understand. Policy terms are confusing. Claim processes are stressful. And nobody explains things in simple words.</p>
+          <p data-i18n="about.p2">We come from years of experience inside the general insurance industry. We saw how customers struggled with complicated words and long documents. We decided to fix that — not by selling insurance, but by helping people understand it.</p>
+          <a href="#contact" data-route="contact" class="btn btn-primary" style="align-self:flex-start; margin-top:6px;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span data-i18n="cta.talk">Talk to a human</span>
+          </a>
+        </div>
+        <div class="about-panel">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#2E9E66" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2H4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h2c0 4-2 6-3 6"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2h-4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h2c0 4-2 6-3 6"/></svg>
+          <div class="pquote" data-i18n="about.founder.q">&ldquo;We want to humanise insurance language. We want transparency to be the default — not a feature you have to ask for.&rdquo;</div>
+          <div style="font-size:13px; font-weight:700; color:var(--color-green-300);"><span data-i18n="about.founder.name">The founders</span> · <span data-i18n="about.founder.role">OffBeat Service</span></div>
+          <div class="about-stats">
+            <div class="s"><div class="n" data-i18n="about.stat.1.n">Hundreds</div><div class="l" data-i18n="about.stat.1.l">of policies explained in simple language</div></div>
+            <div class="s"><div class="n" data-i18n="about.stat.2.n">94%</div><div class="l" data-i18n="about.stat.2.l">of clients said they felt more prepared</div></div>
+            <div class="s"><div class="n" data-i18n="about.stat.3.n">₹0</div><div class="l" data-i18n="about.stat.3.l">commission from any insurance company — ever</div></div>
+            <div class="s"><div class="n" data-i18n="about.stat.4.n">3</div><div class="l" data-i18n="about.stat.4.l">languages: English, Hindi, and Marathi</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding: 8px 0 48px;">
+    <div class="container">
+      <div class="about-values">
+        <div class="value-card">
+          <div class="num">01</div>
+          <h3 data-i18n="about.v1.title">We do not sell insurance.</h3>
+          <p data-i18n="about.v1.body">We are not agents. We are not brokers. We do not earn commission from any insurance company. You pay a small fee for our time, and our only job is to help you understand. That means we are always on your side.</p>
+        </div>
+        <div class="value-card">
+          <div class="num">02</div>
+          <h3 data-i18n="about.v2.title">We speak your language.</h3>
+          <p data-i18n="about.v2.body">English, Hindi, Marathi — and one more language we work hard at every day: plain. We take complicated insurance documents and explain them using everyday words that anyone can understand.</p>
+        </div>
+        <div class="value-card">
+          <div class="num">03</div>
+          <h3 data-i18n="about.v3.title">We do not disappear after.</h3>
+          <p data-i18n="about.v3.body">Renewal time? Hospital visit? Confusing email from the insurance company? We stay reachable. Send us a WhatsApp message anytime. We are here for the long run, not just a single transaction.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</section>
+
+<!-- ================================================== VISION ================================================== -->
+<section class="page" id="vision">
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="eyebrow" data-i18n="vision.eyebrow">Our vision</div>
+      <h1 data-i18n="vision.h1">A world where everyone understands their insurance.</h1>
+    </div>
+  </section>
+
+  <section style="padding: 16px 0 40px;">
+    <div class="container" style="max-width: 820px;">
+      <div class="vision-block">
+        <h2 data-i18n="vision.problem.title">The problem we see</h2>
+        <p data-i18n="vision.problem.p1">Most people in India have insurance, but very few understand what they have bought. They do not know what is covered. They do not know what is excluded. They do not know how to file a claim. And when something goes wrong, they feel helpless.</p>
+        <p data-i18n="vision.problem.p2">On the other side, insurance companies struggle to communicate clearly. Their policy documents are full of legal language. Their emails confuse customers. Their claim process creates frustration instead of trust.</p>
+      </div>
+
+      <div class="vision-block">
+        <h2 data-i18n="vision.build.title">What we want to build</h2>
+        <p data-i18n="vision.build.intro">We want to build a platform where:</p>
+        <ul>
+          <li data-i18n="vision.build.b1">Every person can read their insurance policy and understand what it means</li>
+          <li data-i18n="vision.build.b2">Every family knows what to do when they need to make a claim</li>
+          <li data-i18n="vision.build.b3">Every insurance company can communicate with their customers in clear, simple language</li>
+          <li data-i18n="vision.build.b4">Insurance awareness is available in the language people actually speak — not just English</li>
+        </ul>
+      </div>
+
+      <div style="padding: 24px 0;">
+        <div class="eyebrow" data-i18n="vision.mission.label" style="margin-bottom:12px;">Our mission</div>
+        <div class="mission-statement" data-i18n="vision.mission">We want to make insurance language simple and honest. We want transparency to be the default — not a feature you have to ask for. We believe that when people understand their insurance, they make better decisions, feel less stress, and get the protection they deserve.</div>
+      </div>
+
+      <div class="vision-block">
+        <h2 data-i18n="vision.future.title">Where we are going</h2>
+        <p data-i18n="vision.future.p1">Today we help individuals understand their policies and guide them through the claim process. We also help insurance companies rewrite their documents in simple language.</p>
+        <p data-i18n="vision.future.p2">In the future, we plan to build free educational content in Hindi and Marathi so that insurance awareness reaches everyone — not just people who read English. We believe insurance literacy is a right, not a privilege.</p>
+      </div>
+    </div>
+  </section>
+
+</section>
+
+<!-- ================================================== SERVICES ================================================== -->
+<section class="page" id="services">
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="eyebrow" data-i18n="services.eyebrow">What we offer</div>
+      <h1 data-i18n="services.h1">Simple help for real insurance problems.</h1>
+      <p class="lead" data-i18n="services.lead">Whether you are a person trying to understand your policy, or an insurance company trying to reach your customers better — we can help.</p>
+    </div>
+  </section>
+
+  <!-- Audience switch — side by side, visible without scrolling -->
+  <section style="padding: 4px 0 6px;">
+    <div class="container" style="display:flex; justify-content:center;">
+      <div class="seg-toggle" role="tablist" aria-label="Choose who you are">
+        <button class="active" type="button" role="tab" aria-selected="true" data-switch="services" data-target="customers">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/></svg>
+          <span data-i18n="svc.tab.customers">For you — Customers</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" data-switch="services" data-target="insurers">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01M9 12v.01M9 15v.01"/></svg>
+          <span data-i18n="svc.tab.insurers">For insurance companies</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Panel: Customers -->
+  <div class="switch-panel active" data-panel="services-customers">
+  <section style="padding: 14px 0 44px;">
+    <div class="container">
+      <div class="sec-head" style="margin-bottom:24px;">
+        <h2 class="title" data-i18n="services.b2c.title">For individuals & families</h2>
+        <p class="lead" data-i18n="services.b2c.intro">We help everyday people understand insurance. We do not sell policies. We do not work for any insurance company. We work for you.</p>
+      </div>
+
+      <div class="grid-2">
+
+        <div class="biz-card">
+          <div class="row-ico">
+            <div class="ico-wrap" style="background: var(--color-orange-100);">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
+            </div>
+            <span class="price-tag">₹499 – ₹999</span>
+          </div>
+          <h3 data-i18n="svc.claim.h">Claim guidance</h3>
+          <p data-i18n="svc.claim.what">Going through a claim is stressful. We help you understand the entire process from start to finish.</p>
+          <div class="bullets">
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg><span data-i18n="svc.claim.b1">Explain the claim process step by step — what happens, in what order, and how long it usually takes</span></div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg><span data-i18n="svc.claim.b2">Tell you exactly which documents you need and how to prepare them</span></div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg><span data-i18n="svc.claim.b3">Show you how to write emails and letters to your insurance company</span></div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg><span data-i18n="svc.claim.b4">Explain what to do if your claim is rejected — your rights and next steps</span></div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg><span data-i18n="svc.claim.b5">Available for Motor, Health, Marine, and Property claims</span></div>
+          </div>
+          <div class="pricing-meta">
+            <div class="row"><span class="k" data-i18n="svc.label.format">Format</span><span class="v">WhatsApp + 1 call</span></div>
+            <div class="row"><span class="k" data-i18n="svc.label.time">Time</span><span class="v">2–3 hours · within 48 hours</span></div>
+          </div>
+        </div>
+
+        <div class="biz-card">
+          <div class="row-ico">
+            <div class="ico-wrap" style="background: var(--color-orange-100);">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <span class="price-tag">₹299 – ₹499</span>
+          </div>
+          <h3 data-i18n="svc.decode.h">Policy decode</h3>
+          <p data-i18n="svc.decode.what">Insurance policies are long and confusing. We read yours line by line and give you a short, clear summary.</p>
+          <div class="bullets">
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg><span data-i18n="svc.decode.b1">Read your entire policy document</span></div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg><span data-i18n="svc.decode.b2">Create a 1-page summary in plain language covering what is covered, what is not, waiting periods, limits, and important conditions</span></div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg><span data-i18n="svc.decode.b3">Highlight the parts that matter most for your situation</span></div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg><span data-i18n="svc.decode.b4">Delivered as a PDF you can save and refer to anytime</span></div>
+          </div>
+          <div class="pricing-meta">
+            <div class="row"><span class="k" data-i18n="svc.label.format">Format</span><span class="v">PDF + walkthrough</span></div>
+            <div class="row"><span class="k" data-i18n="svc.label.time">Time</span><span class="v">1–2 hours · within 24 hours</span></div>
+          </div>
+        </div>
+
+        <div class="biz-card">
+          <div class="row-ico">
+            <div class="ico-wrap" style="background: var(--color-orange-100);">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/><path d="M9 4h6"/><path d="M9 20h6"/></svg>
+            </div>
+            <span class="price-tag">₹499 – ₹799</span>
+          </div>
+          <h3 data-i18n="svc.compare.h">Plan comparison</h3>
+          <p data-i18n="svc.compare.what">Buying insurance but not sure which plan suits you? We help you understand how different plans compare.</p>
+          <div class="bullets">
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg><span data-i18n="svc.compare.b1">Compare 3–5 plans from different companies based on your needs</span></div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg><span data-i18n="svc.compare.b2">Show you a clear comparison table: coverage, exclusions, premium, and important differences</span></div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg><span data-i18n="svc.compare.b3">Explain the pros and cons of each option in simple language</span></div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg><span data-i18n="svc.compare.b4">Help you understand what questions to ask before you decide</span></div>
+          </div>
+          <div class="pricing-meta">
+            <div class="row"><span class="k" data-i18n="svc.label.format">Format</span><span class="v">PDF + 15-min call</span></div>
+            <div class="row"><span class="k" data-i18n="svc.label.time">Time</span><span class="v">2–3 hours · within 48 hours</span></div>
+          </div>
+        </div>
+
+        <div class="biz-card">
+          <div class="row-ico">
+            <div class="ico-wrap" style="background: var(--color-orange-100);">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+            </div>
+            <span class="price-tag">₹199 – ₹399</span>
+          </div>
+          <h3 data-i18n="svc.aware.h">Insurance awareness session</h3>
+          <p data-i18n="svc.aware.what">A 30-minute one-on-one call where we answer your insurance questions in simple language.</p>
+          <div class="bullets">
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg><span data-i18n="svc.aware.b1">Explain insurance basics — health, motor, term life, or any type you want to learn about</span></div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg><span data-i18n="svc.aware.b2">Answer your specific questions about your policy or situation</span></div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg><span data-i18n="svc.aware.b3">Share tips on what to check before buying or renewing</span></div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg><span data-i18n="svc.aware.b4">Summary notes sent after the call via WhatsApp</span></div>
+          </div>
+          <div class="pricing-meta">
+            <div class="row"><span class="k" data-i18n="svc.label.format">Format</span><span class="v">Video / voice call</span></div>
+            <div class="row"><span class="k" data-i18n="svc.label.time">Time</span><span class="v">30–45 minutes</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section sunken">
+    <div class="container" style="display:flex; flex-direction:column; gap:24px;">
+      <div class="sec-head">
+        <div class="eyebrow" data-i18n="svc.cover.title">What we cover</div>
+        <h2 class="title">General Insurance — start to finish.</h2>
+      </div>
+      <div class="grid-4">
+        <div class="cat-card">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M5 17h-2v-6l2-5h9l4 5h2a2 2 0 0 1 2 2v4h-2"/></svg></div>
+          <div class="name" data-i18n="svc.cover.motor">Motor</div><div class="sub" data-i18n="svc.cover.motor.sub">Private + commercial</div>
+        </div>
+        <div class="cat-card">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></div>
+          <div class="name" data-i18n="svc.cover.health">Health</div><div class="sub" data-i18n="svc.cover.health.sub">Individual + family floater</div>
+        </div>
+        <div class="cat-card">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div class="name" data-i18n="svc.cover.property">Property</div><div class="sub" data-i18n="svc.cover.property.sub">Home, shop, fire</div>
+        </div>
+        <div class="cat-card">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><path d="M20 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/></svg></div>
+          <div class="name" data-i18n="svc.cover.travel">Travel + others</div><div class="sub" data-i18n="svc.cover.travel.sub">Marine, personal accident</div>
+        </div>
+      </div>
+      <p data-i18n="svc.note" style="font-size:13px; color: var(--color-navy-500); font-style: italic; line-height:1.6; max-width:880px; margin-top:8px;">We provide education and guidance only. We do not sell insurance, settle claims on your behalf, or act as your agent. For buying a policy, please contact a licensed insurance agent or visit the insurance company directly.</p>
+    </div>
+  </section>
+
+  </div><!-- /panel customers -->
+
+  <!-- Panel: Insurers -->
+  <div class="switch-panel" data-panel="services-insurers">
+  <section style="padding: 14px 0 44px;">
+    <div class="container">
+      <div class="sec-head" style="margin-bottom:24px;">
+        <h2 class="title" data-i18n="services.b2b.title">For insurance companies</h2>
+        <p class="lead" data-i18n="services.b2b.intro">We help insurance companies communicate better. We rewrite your documents, emails, and customer journeys so your customers actually understand your product.</p>
+      </div>
+
+      <div class="grid-2">
+
+        <div class="biz-card">
+          <div class="row-ico">
+            <div class="ico-wrap">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#16633E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+            </div>
+            <span class="price-tag" style="background: var(--color-teal-100); color: var(--color-teal-700);">₹5K – ₹25K</span>
+          </div>
+          <h3 data-i18n="svc.content.h">Content writing for insurance</h3>
+          <p data-i18n="svc.content.what">We write clear, simple content for insurance companies and finance brands.</p>
+          <div class="bullets">
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg><span data-i18n="svc.content.b1">Social media posts, blog articles, and email sequences</span></div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg><span data-i18n="svc.content.b2">Policy explainers and product one-pagers in plain English</span></div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg><span data-i18n="svc.content.b3">Content available in English, Hindi, and Marathi</span></div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg><span data-i18n="svc.content.b4">Consistent brand voice across all materials</span></div>
+          </div>
+          <div class="pricing-meta">
+            <div class="row"><span class="k" data-i18n="svc.label.for">For</span><span class="v">Insurance cos, fintechs</span></div>
+          </div>
+        </div>
+
+        <div class="biz-card">
+          <div class="row-ico">
+            <div class="ico-wrap">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#16633E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            </div>
+            <span class="price-tag" style="background: var(--color-teal-100); color: var(--color-teal-700);">₹15K – ₹50K</span>
+          </div>
+          <h3 data-i18n="svc.cx.h">Customer journey audit</h3>
+          <p data-i18n="svc.cx.what">We map your customer's complete experience — from buying a policy to filing a claim — and fix the communication gaps.</p>
+          <div class="bullets">
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg><span data-i18n="svc.cx.b1">Full customer lifecycle map: onboarding, renewal, claim, and complaint stages</span></div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg><span data-i18n="svc.cx.b2">Audit of every touchpoint: emails, SMS, app screens, IVR scripts, chatbot responses</span></div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg><span data-i18n="svc.cx.b3">Rewritten versions of all customer-facing communication in plain language</span></div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg><span data-i18n="svc.cx.b4">Hindi and Marathi translations if needed</span></div>
+          </div>
+          <div class="pricing-meta">
+            <div class="row"><span class="k" data-i18n="svc.label.for">For</span><span class="v">Insurance companies, TPAs</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section style="padding: 8px 0 52px;">
+    <div class="container">
+      <div class="cta-band teal">
+        <div style="display:flex; flex-direction:column; gap:8px; max-width:600px;">
+          <h3 data-i18n="svc.sample.title">See our work first. Send us one policy document.</h3>
+          <p data-i18n="svc.sample.body">Send us any one policy document. We will send back a 5-page rewrite showing the before and after. No charge. No obligation. You will see exactly how we simplify insurance language.</p>
+        </div>
+        <a href="#contact" data-route="contact" class="btn btn-primary btn-lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+          <span data-i18n="svc.sample.cta">Send a policy for free audit</span>
+        </a>
+      </div>
+    </div>
+  </section>
+  </div><!-- /panel insurers -->
+
+</section>
+
+<!-- ================================================== CUSTOMER VIEWS / BLOG ================================================== -->
+<section class="page" id="views">
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="eyebrow" data-i18n="views.eyebrow">What our clients say</div>
+      <h1 data-i18n="views.h1">Real people. Real experiences.</h1>
+      <p class="lead" data-i18n="views.lead">Here is what our clients have to say about working with us. Below, you will also find our latest educational posts about insurance and finance.</p>
+    </div>
+  </section>
+
+  <section style="padding: 24px 0 44px;">
+    <div class="container">
+      <div class="grid-2" style="gap:24px;">
+        <div class="testimonial-card">
+          <svg class="quote-mark" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2H4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h2c0 4-2 6-3 6"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2h-4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h2c0 4-2 6-3 6"/></svg>
+          <p class="body" data-i18n="views.t1.body">&ldquo;I was confused about my mother's hospital claim for three months. Offbeat explained every step to me in Marathi — what documents I needed, what the timeline looked like, and what to say to the insurance company. For the first time, I felt prepared and confident.&rdquo;</p>
+          <div class="meta">
+            <div class="avatar">AK</div>
+            <div><div class="name" data-i18n="views.t1.name">Anand K.</div><div class="city" data-i18n="views.t1.city">Pune</div></div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <svg class="quote-mark" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2H4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h2c0 4-2 6-3 6"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2h-4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h2c0 4-2 6-3 6"/></svg>
+          <p class="body" data-i18n="views.t2.body">&ldquo;My agent sold us a health plan without explaining the exclusions. Offbeat read our entire policy and showed me what was NOT covered — it was on page 11. I now understand what questions to ask before choosing a plan. That knowledge is worth more than any discount.&rdquo;</p>
+          <div class="meta">
+            <div class="avatar">PD</div>
+            <div><div class="name" data-i18n="views.t2.name">Priya D.</div><div class="city" data-i18n="views.t2.city">Aurangabad</div></div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <svg class="quote-mark" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2H4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h2c0 4-2 6-3 6"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2h-4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h2c0 4-2 6-3 6"/></svg>
+          <p class="body" data-i18n="views.t3.body">&ldquo;I always renewed my car insurance without reading the policy. Offbeat decoded the entire thing for me in 20 minutes on WhatsApp. Turns out I was paying for things I did not need and missing an add-on I should have had. Simple, fast, and no sales pitch.&rdquo;</p>
+          <div class="meta">
+            <div class="avatar">RM</div>
+            <div><div class="name" data-i18n="views.t3.name">Rohan M.</div><div class="city" data-i18n="views.t3.city">Mumbai</div></div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <svg class="quote-mark" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2H4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h2c0 4-2 6-3 6"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2h-4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h2c0 4-2 6-3 6"/></svg>
+          <p class="body" data-i18n="views.t4.body">&ldquo;We are an insurance startup. Offbeat rewrote our entire policy welcome email in plain English and Hindi. Our customer complaints about ‘confusing emails' dropped by half within two months. They understand our brand and our voice.&rdquo;</p>
+          <div class="meta">
+            <div class="avatar" style="background: var(--color-teal-100); color: var(--color-teal-700);">B2B</div>
+            <div><div class="name" data-i18n="views.t4.name">Insurance startup team</div><div class="city" data-i18n="views.t4.city">Mumbai</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section sunken">
+    <div class="container" style="display:flex; flex-direction:column; gap:24px;">
+      <div class="sec-head">
+        <div class="eyebrow">Blog</div>
+        <h2 class="title" data-i18n="blog.title">Latest from the blog</h2>
+      </div>
+      <div class="grid-3" style="gap: 18px;">
+        <button type="button" class="blog-card" data-article="1">
+          <span class="tag">Health</span>
+          <h3 data-i18n="blog.1.title">5 Things Your Health Insurance Does NOT Cover</h3>
+          <p data-i18n="blog.1.body">A simple list of common exclusions in health insurance policies that most people do not know about until it is too late.</p>
+          <span class="read"><span data-i18n="blog.read">Read article</span> →</span>
+        </button>
+        <button type="button" class="blog-card" data-article="2">
+          <span class="tag">Career</span>
+          <h3 data-i18n="blog.2.title">Your Employer Health Insurance Ends When You Resign. Then What?</h3>
+          <p data-i18n="blog.2.body">What happens to your group cover when you leave a job, and what you should do before your last working day.</p>
+          <span class="read"><span data-i18n="blog.read">Read article</span> →</span>
+        </button>
+        <button type="button" class="blog-card" data-article="3">
+          <span class="tag">Claims</span>
+          <h3 data-i18n="blog.3.title">Claim Rejected? Here Are 3 Things to Do Before You Panic</h3>
+          <p data-i18n="blog.3.body">A step-by-step guide for anyone whose insurance claim has been rejected. Covers how to understand the reason, how to file an appeal, and when to escalate.</p>
+          <span class="read"><span data-i18n="blog.read">Read article</span> →</span>
+        </button>
+        <button type="button" class="blog-card" data-article="4">
+          <span class="tag">Health</span>
+          <h3 data-i18n="blog.4.title">Cashless Does NOT Mean Free: What You Still Pay</h3>
+          <p data-i18n="blog.4.body">Many people think cashless means zero cost. This post explains deductibles, co-pay, and sub-limits that can still cost you money.</p>
+          <span class="read"><span data-i18n="blog.read">Read article</span> →</span>
+        </button>
+        <button type="button" class="blog-card" data-article="5">
+          <span class="tag">Free PDF</span>
+          <h3 data-i18n="blog.5.title">The One-Page Insurance Checklist Every Family Needs</h3>
+          <p data-i18n="blog.5.body">A downloadable checklist covering: what documents to keep ready, what to verify in your policy, and what to do in an emergency. Available as a free PDF.</p>
+          <span class="read"><span data-i18n="blog.read">Read article</span> →</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+</section>
+
+<!-- ================================================== REAL PROBLEMS ================================================== -->
+<section class="page" id="problems">
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="eyebrow" data-i18n="rp.eyebrow">Real problems, simple solutions</div>
+      <h1 data-i18n="rp.h1">These stories sound familiar? We can help.</h1>
+      <p class="lead" data-i18n="rp.lead">Insurance problems happen to everyone — individuals and companies alike. Here are some real situations (names changed) and how understanding insurance better can help.</p>
+    </div>
+  </section>
+
+  <!-- Audience switch -->
+  <section style="padding: 4px 0 6px;">
+    <div class="container" style="display:flex; justify-content:center;">
+      <div class="seg-toggle" role="tablist" aria-label="Whose problems">
+        <button class="active" type="button" role="tab" aria-selected="true" data-switch="problems" data-target="customers">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/></svg>
+          <span data-i18n="rp.tab.customers">Customers</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" data-switch="problems" data-target="insurers">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01M9 12v.01M9 15v.01"/></svg>
+          <span data-i18n="rp.tab.insurers">Insurance companies</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Panel: Customers -->
+  <div class="switch-panel active" data-panel="problems-customers">
+  <section style="padding: 14px 0 44px;">
+    <div class="container">
+      <div class="sec-head" style="align-items:center; text-align:center; margin-bottom:22px;">
+        <h2 class="title" data-i18n="rp.customers.title">Problems faced by customers</h2>
+      </div>
+      <div class="rp-cols">
+
+        <details class="rp-item customer" open>
+          <summary>
+            <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></span>
+            <span class="q" data-i18n="rp.c1.title">&ldquo;My health claim was rejected and nobody told me why.&rdquo;</span>
+            <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="rp-body">
+            <div class="cs-row"><div class="k" data-i18n="rp.k.situation">Situation</div><div class="v">Sunita, 52, was hospitalised for a knee replacement. She had a health insurance policy with ₹5 lakh sum insured. After discharge, the hospital submitted a claim for ₹3.2 lakh. Two weeks later, the insurance company rejected the claim. The rejection letter was full of legal terms she could not understand.</div></div>
+            <div class="cs-row"><div class="k" data-i18n="rp.k.wrong">What went wrong</div><div class="v">Sunita's knee surgery had a 2-year waiting period for pre-existing conditions. She had bought the policy only 18 months ago. This was written on page 8 of her policy, but nobody explained it to her when she bought it.</div></div>
+            <div class="cs-row"><div class="k" data-i18n="rp.k.helps">How education helps</div><div class="v">If Sunita had decoded her policy before the surgery, she would have known about the waiting period. She could have waited six more months, or she could have planned her finances differently. Understanding your policy BEFORE you need it can save you lakhs.</div></div>
+            <div class="cs-row"><div class="k" data-i18n="rp.k.do">What we would do</div><div class="v">Decode her policy, explain the rejection reason in simple words, show her how to file a complaint with the insurance company's grievance officer, and explain the escalation process to IRDAI if needed.</div></div>
+          </div>
+        </details>
+
+        <details class="rp-item customer">
+          <summary>
+            <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></span>
+            <span class="q" data-i18n="rp.c2.title">&ldquo;I paid for comprehensive car insurance but they deducted 40% of my claim.&rdquo;</span>
+            <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="rp-body">
+            <div class="cs-row"><div class="k" data-i18n="rp.k.situation">Situation</div><div class="v">Rahul's car was damaged in a flood. Repair cost: ₹2.1 lakh. Insurance company approved only ₹1.26 lakh. He was shocked at the 40% deduction and felt cheated.</div></div>
+            <div class="cs-row"><div class="k" data-i18n="rp.k.wrong">What went wrong</div><div class="v">Rahul did not know about depreciation. In a standard comprehensive policy, the insurance company deducts the depreciation value of parts (rubber, plastic, fibre, glass). His car was 5 years old, so the deduction was significant. He had not added the &ldquo;zero depreciation&rdquo; add-on, which would have covered the full cost.</div></div>
+            <div class="cs-row"><div class="k" data-i18n="rp.k.helps">How education helps</div><div class="v">If Rahul had understood what depreciation means and how it affects claims, he could have added the zero-dep add-on for just ₹1,500–2,000 extra per year. That small amount would have saved him ₹84,000 on this single claim.</div></div>
+            <div class="cs-row"><div class="k" data-i18n="rp.k.do">What we would do</div><div class="v">Explain how depreciation works, show him the difference between his current policy and a zero-dep policy, and help him make an informed decision at renewal time.</div></div>
+          </div>
+        </details>
+
+        <details class="rp-item customer">
+          <summary>
+            <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></span>
+            <span class="q" data-i18n="rp.c3.title">&ldquo;My father passed away and we do not know how to claim his life insurance.&rdquo;</span>
+            <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="rp-body">
+            <div class="cs-row"><div class="k" data-i18n="rp.k.situation">Situation</div><div class="v">Anil's father had a term insurance policy. After his passing, the family found the policy document but did not know what to do next. They did not know who to call, what forms to fill, or what documents were needed. The insurance company's website was confusing.</div></div>
+            <div class="cs-row"><div class="k" data-i18n="rp.k.wrong">What went wrong</div><div class="v">The family had never been told about the claim process. The nominee details on the policy were outdated (still listing Anil's grandmother, who had passed away years ago).</div></div>
+            <div class="cs-row"><div class="k" data-i18n="rp.k.helps">How education helps</div><div class="v">Every family should know: who is the nominee, where is the policy document, what is the policy number, and what are the basic steps to file a claim. These five minutes of preparation can save weeks of confusion during the most difficult time.</div></div>
+            <div class="cs-row"><div class="k" data-i18n="rp.k.do">What we would do</div><div class="v">Walk the family through the claim process step by step, explain what documents are needed (death certificate, policy copy, nominee ID, bank details), and help them prepare everything before contacting the insurance company.</div></div>
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+  </div><!-- /panel customers -->
+
+  <!-- Panel: Insurers -->
+  <div class="switch-panel" data-panel="problems-insurers">
+  <section style="padding: 14px 0 44px;">
+    <div class="container">
+      <div class="sec-head" style="align-items:center; text-align:center; margin-bottom:22px;">
+        <h2 class="title" data-i18n="rp.insurers.title">Problems faced by insurance companies</h2>
+      </div>
+      <div class="rp-cols">
+
+        <details class="rp-item insurer" open>
+          <summary>
+            <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></span>
+            <span class="q" data-i18n="rp.i1.title">&ldquo;Our customers do not read the policy document. Then they complain.&rdquo;</span>
+            <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="rp-body">
+            <div class="cs-row"><div class="k" data-i18n="rp.k.situation">Situation</div><div class="v">A mid-size health insurance company sends a 34-page policy document to every new customer. The document is written in legal English with long sentences and technical terms. Less than 5% of customers read past page 2.</div></div>
+            <div class="cs-row"><div class="k" data-i18n="rp.k.result">Result</div><div class="v">When customers file claims, they are surprised by exclusions, waiting periods, and sub-limits. This leads to angry calls, social media complaints, and IRDAI grievances. The company's complaint ratio keeps increasing.</div></div>
+            <div class="cs-row"><div class="k" data-i18n="rp.k.howwe">How OffBeat Service helps</div><div class="v">We rewrite the policy document in plain language. We create a 2-page summary that explains coverage, exclusions, and limits in everyday words. We deliver it in English, Hindi, and Marathi. When customers understand what they bought, complaints go down and trust goes up.</div></div>
+          </div>
+        </details>
+
+        <details class="rp-item insurer">
+          <summary>
+            <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></span>
+            <span class="q" data-i18n="rp.i2.title">&ldquo;Our renewal rate dropped because customers say they do not understand our emails.&rdquo;</span>
+            <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="rp-body">
+            <div class="cs-row"><div class="k" data-i18n="rp.k.situation">Situation</div><div class="v">A motor insurance company noticed that renewal rates dropped from 68% to 54% over one year. When they surveyed customers who did not renew, the top reason was: &ldquo;I did not understand the renewal email.&rdquo;</div></div>
+            <div class="cs-row"><div class="k" data-i18n="rp.k.result">Result</div><div class="v">The renewal email contained terms like &ldquo;incumbent NCB&rdquo;, &ldquo;vehicle IDV adjustment&rdquo;, and &ldquo;extant regulatory compliance&rdquo;. Customers either ignored the email or switched to a competitor who sent simpler messages.</div></div>
+            <div class="cs-row"><div class="k" data-i18n="rp.k.howwe">How OffBeat Service helps</div><div class="v">We audit the entire customer email journey — from welcome email to renewal reminder to claim update. We rewrite every email in simple, human language. We test the new versions with real customers. In our experience, clear communication directly improves renewal rates and reduces call centre volume.</div></div>
+          </div>
+        </details>
+
+        <details class="rp-item insurer">
+          <summary>
+            <span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></span>
+            <span class="q" data-i18n="rp.i3.title">&ldquo;Our chatbot makes customers angrier instead of helping them.&rdquo;</span>
+            <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="rp-body">
+            <div class="cs-row"><div class="k" data-i18n="rp.k.situation">Situation</div><div class="v">An insurance company launched a WhatsApp chatbot to handle customer queries. But the chatbot responses were copied from the policy document. When customers asked &ldquo;Is my surgery covered?&rdquo;, the chatbot replied: &ldquo;Coverage for surgical procedures is subject to the terms, conditions, and exclusions as specified in your policy schedule and annexures thereto.&rdquo;</div></div>
+            <div class="cs-row"><div class="k" data-i18n="rp.k.result">Result</div><div class="v">Customers found the chatbot useless and called the helpline instead. Call centre volume increased by 30% after the chatbot launch — the opposite of what was intended.</div></div>
+            <div class="cs-row"><div class="k" data-i18n="rp.k.howwe">How OffBeat Service helps</div><div class="v">We rewrite chatbot scripts and IVR responses in natural, human language. Instead of legal text, the chatbot would say: &ldquo;Your surgery may be covered depending on your plan and waiting period. Can you share your policy number so I can check for you?&rdquo; We create response libraries in English, Hindi, and Marathi.</div></div>
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+  </div><!-- /panel insurers -->
+
+</section>
+
+<!-- ================================================== FAQs ================================================== -->
+<section class="page" id="faqs">
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="eyebrow" data-i18n="faq.eyebrow">Learn for free</div>
+      <h1 data-i18n="faq.h1">Insurance Words, Explained Simply</h1>
+      <p class="lead" data-i18n="faq.lead">Insurance documents are full of confusing words. This page explains the most common terms in simple, everyday language. Free. No sign-up needed.</p>
+    </div>
+  </section>
+
+  <section style="padding: 16px 0 56px;">
+    <div class="container">
+      <div class="faq-search-wrap">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="faq-search" type="search" placeholder="Search a term (e.g. premium, claim, NCB)…" data-i18n-ph="faq.search" aria-label="Search insurance terms">
+      </div>
+
+      <div class="faq-grid">
+
+        <details class="faq-card"><summary><div class="term"><span class="en">1. Premium</span><span class="lang"><span lang="hi"><strong>HI:</strong> प्रीमियम</span><span lang="mr"><strong>MR:</strong> प्रीमियम</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">The amount you pay to the insurance company to keep your policy active. Think of it like a subscription fee. You pay every month or once a year. In return, the company promises to help you when something goes wrong.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">2. Sum Insured</span><span class="lang"><span lang="hi"><strong>HI:</strong> बीमित राशि</span><span lang="mr"><strong>MR:</strong> विमा रक्कम</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">The maximum amount your insurance company will pay if you make a claim. If your sum insured is 5 lakh, the company will not pay more than 5 lakh — no matter how big the expense.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">3. Policy Term</span><span class="lang"><span lang="hi"><strong>HI:</strong> पॉलिसी अवधि</span><span lang="mr"><strong>MR:</strong> पॉलिसी मुदत</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">The time period for which your insurance policy is valid. Most general insurance policies last one year. After that, you need to renew it (pay again) to keep the coverage going.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">4. Claim</span><span class="lang"><span lang="hi"><strong>HI:</strong> क्लेम / दावा</span><span lang="mr"><strong>MR:</strong> क्लेम / दावा</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">When something bad happens — an accident, hospital visit, or theft — and you ask the insurance company to pay for it. Filing a claim means telling the company: this happened, please pay as you promised.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">5. Deductible</span><span class="lang"><span lang="hi"><strong>HI:</strong> कटौती</span><span lang="mr"><strong>MR:</strong> वजावट</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">The amount you pay from your own pocket before the insurance company starts paying. For example, if your deductible is ₹5,000 and the total bill is ₹50,000, you pay ₹5,000 and the company pays ₹45,000.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">6. Co-pay / Co-payment</span><span class="lang"><span lang="hi"><strong>HI:</strong> सह-भुगतान</span><span lang="mr"><strong>MR:</strong> सह-देय</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">A percentage of the bill you must pay yourself. If your policy has 20% co-pay and the bill is ₹1 lakh, you pay ₹20,000 and the company pays ₹80,000. Higher co-pay means lower premium.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">7. Cashless Claim</span><span class="lang"><span lang="hi"><strong>HI:</strong> कैशलेस क्लेम</span><span lang="mr"><strong>MR:</strong> कॅशलेस क्लेम</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">When you get treated at a hospital on your insurance company's approved list, the company pays the hospital directly. You do not pay upfront. But cashless does NOT mean free — you may still pay deductibles or co-pay.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">8. Reimbursement</span><span class="lang"><span lang="hi"><strong>HI:</strong> प्रतिपूर्ति</span><span lang="mr"><strong>MR:</strong> परतफेड</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">When you pay the hospital first from your own money, then send the bills to the insurance company and they pay you back. This happens when the hospital is not on the company's network list.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">9. Waiting Period</span><span class="lang"><span lang="hi"><strong>HI:</strong> प्रतीक्षा अवधि</span><span lang="mr"><strong>MR:</strong> प्रतीक्षा कालावधी</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">A fixed time after buying the policy during which certain things are not covered. Many health policies do not cover knee surgery for the first 2 years. Pre-existing diseases often have a 2–4 year waiting period.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">10. Pre-existing Disease</span><span class="lang"><span lang="hi"><strong>HI:</strong> पहले से मौजूद बीमारी</span><span lang="mr"><strong>MR:</strong> आधीपासूनचा आजार</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">A health condition you already had before buying the policy — like diabetes, blood pressure, thyroid, or asthma. Most policies will cover these, but only after a waiting period of 2–4 years.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">11. Exclusion</span><span class="lang"><span lang="hi"><strong>HI:</strong> अपवर्जन</span><span lang="mr"><strong>MR:</strong> वगळणी</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">Things your policy will NOT cover. Every policy has a list of exclusions. Common examples: cosmetic surgery, injuries from alcohol, war. Always read the exclusions before buying any policy.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">12. No Claim Bonus (NCB)</span><span class="lang"><span lang="hi"><strong>HI:</strong> नो क्लेम बोनस</span><span lang="mr"><strong>MR:</strong> नो क्लेम बोनस</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">A discount on your next year's premium if you did not make any claim this year. In car insurance, NCB can go up to 50% discount after 5 years without a claim. It rewards you for being careful.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">13. IDV (Insured Declared Value)</span><span class="lang"><span lang="hi"><strong>HI:</strong> IDV / घोषित मूल्य</span><span lang="mr"><strong>MR:</strong> IDV / घोषित मूल्य</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">The current market value of your vehicle after reducing for wear and tear. If your car is stolen or completely destroyed, the company pays you the IDV amount — not the original price you paid.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">14. Third-Party Insurance</span><span class="lang"><span lang="hi"><strong>HI:</strong> थर्ड-पार्टी बीमा</span><span lang="mr"><strong>MR:</strong> थर्ड-पार्टी विमा</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">Covers damage you cause to OTHER people or their property. If you hit someone's car or injure a person, this pays for their losses. It is required by law in India for all vehicles. It does NOT cover damage to YOUR car.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">15. Comprehensive Insurance</span><span class="lang"><span lang="hi"><strong>HI:</strong> व्यापक बीमा</span><span lang="mr"><strong>MR:</strong> सर्वसमावेशक विमा</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">Covers BOTH third-party damage AND damage to your own vehicle. Includes accidents, theft, fire, floods, and more. It costs more but gives much better protection than third-party-only.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">16. Zero Depreciation</span><span class="lang"><span lang="hi"><strong>HI:</strong> ज़ीरो डेप्रिसिएशन</span><span lang="mr"><strong>MR:</strong> शून्य घसारा</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">An add-on for car insurance. Normally, the company reduces your claim amount because parts lose value over time. With zero depreciation, they pay the full cost of new parts without any age-based deduction.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">17. Sub-limit</span><span class="lang"><span lang="hi"><strong>HI:</strong> उप-सीमा</span><span lang="mr"><strong>MR:</strong> उप-मर्यादा</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">A cap on specific expenses within your overall coverage. Your policy may cover 5 lakh total, but room rent may be limited to ₹5,000/day. If your room costs ₹8,000/day, you pay the extra ₹3,000 yourself.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">18. TPA (Third Party Administrator)</span><span class="lang"><span lang="hi"><strong>HI:</strong> टीपीए</span><span lang="mr"><strong>MR:</strong> टीपीए</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">A company hired by your insurer to process your health claims. They approve cashless requests, check your documents, and coordinate with hospitals. They are the middleman between you and the insurance company.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">19. Network Hospital</span><span class="lang"><span lang="hi"><strong>HI:</strong> नेटवर्क हॉस्पिटल</span><span lang="mr"><strong>MR:</strong> नेटवर्क रुग्णालय</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">A hospital that has a tie-up with your insurance company. At network hospitals, you can get cashless treatment. At other hospitals, you pay first and claim reimbursement later. Always check the list before admission.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">20. Renewal</span><span class="lang"><span lang="hi"><strong>HI:</strong> नवीनीकरण</span><span lang="mr"><strong>MR:</strong> नूतनीकरण</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">Paying your premium again to keep the policy active for another year. If you miss the renewal date, your policy may lapse (stop working) and you may lose benefits like NCB or waiting period credit.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">21. Grace Period</span><span class="lang"><span lang="hi"><strong>HI:</strong> छूट अवधि</span><span lang="mr"><strong>MR:</strong> सवलत कालावधी</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">Extra days (usually 15–30) after your renewal date during which the company still lets you renew without losing benefits. But during the grace period, you are usually NOT covered for any new claims.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">22. Nominee</span><span class="lang"><span lang="hi"><strong>HI:</strong> नामांकित</span><span lang="mr"><strong>MR:</strong> नामनिर्देशित</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">The person who receives the insurance money if something happens to you. In life or accident policies, the nominee gets the payout. Keep your nominee details updated — many claims get stuck because this information is old.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">23. Rider / Add-on</span><span class="lang"><span lang="hi"><strong>HI:</strong> राइडर / ऐड-ऑन</span><span lang="mr"><strong>MR:</strong> रायडर / ॲड-ऑन</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">Extra features you can add to your basic policy by paying a little more. Examples: zero depreciation in car insurance, critical illness cover in health insurance, roadside assistance. Gives better protection than the basic plan alone.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">24. Claim Settlement Ratio</span><span class="lang"><span lang="hi"><strong>HI:</strong> क्लेम सेटलमेंट अनुपात</span><span lang="mr"><strong>MR:</strong> क्लेम सेटलमेंट गुणोत्तर</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">The percentage of claims an insurance company actually pays out of all the claims it receives. If a company has a 95% ratio, it means out of 100 claims, it paid 95. Higher is usually better.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">25. Endorsement</span><span class="lang"><span lang="hi"><strong>HI:</strong> समर्थन</span><span lang="mr"><strong>MR:</strong> पृष्ठांकन</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">A written change to your existing policy. If you buy car insurance and later add alloy wheels, you ask the company to update your policy. That update is called an endorsement. Always get changes recorded officially.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">26. Subrogation</span><span class="lang"><span lang="hi"><strong>HI:</strong> प्रत्यासन</span><span lang="mr"><strong>MR:</strong> सबरोगेशन</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">After the insurance company pays your claim, they can recover that money from the person who caused the damage. If someone crashes into your car and your insurer pays for repairs, your insurer can demand that money from the other driver's insurer.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">27. Portability</span><span class="lang"><span lang="hi"><strong>HI:</strong> पोर्टेबिलिटी</span><span lang="mr"><strong>MR:</strong> पोर्टेबिलिटी</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">The option to switch your health insurance from one company to another without losing your waiting period benefits. If you completed 2 years of waiting with Company A, you can carry that credit to Company B.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">28. Floater Policy</span><span class="lang"><span lang="hi"><strong>HI:</strong> फ्लोटर पॉलिसी</span><span lang="mr"><strong>MR:</strong> फ्लोटर पॉलिसी</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">One policy that covers your whole family under a shared limit. Instead of separate policies for each person, everyone shares the same sum insured. It is usually cheaper, but remember: the total limit is shared.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">29. Moral Hazard</span><span class="lang"><span lang="hi"><strong>HI:</strong> नैतिक जोखिम</span><span lang="mr"><strong>MR:</strong> नैतिक धोका</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">When someone behaves carelessly BECAUSE they have insurance. For example, driving recklessly knowing insurance will pay for damage. Companies watch for this and may reject claims if they suspect careless behaviour on purpose.</div></details>
+
+        <details class="faq-card"><summary><div class="term"><span class="en">30. Indemnity</span><span class="lang"><span lang="hi"><strong>HI:</strong> क्षतिपूर्ति</span><span lang="mr"><strong>MR:</strong> नुकसानभरपाई</span></span></div><svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="body">Insurance puts you back in the same financial position as before the loss — not better, not worse. If your phone worth ₹15,000 is stolen, you get ₹15,000, not the price of a new phone. Insurance is not meant to be a profit.</div></details>
+
+      </div>
+
+      <div class="faq-empty" id="faq-empty" data-i18n="faq.empty">No terms match your search. Try a shorter word.</div>
+    </div>
+  </section>
+
+</section>
+
+<!-- ================================================== CONTACT / WHATSAPP JOURNEY ================================================== -->
+<section class="page" id="contact">
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="eyebrow" data-i18n="contact.eyebrow">Get in touch</div>
+      <h1 data-i18n="contact.h1">Tell us a little. We will take it from there.</h1>
+      <p class="lead" data-i18n="contact.lead">Send us a WhatsApp message, fill the form, or email us. We reply in your language — usually within 2 hours.</p>
+    </div>
+  </section>
+
+  <section style="padding: 12px 0 48px;">
+    <div class="container">
+      <div class="contact-grid">
+
+        <form class="form-card" id="contact-form">
+          <div class="form-grid">
+            <div>
+              <label class="form-label" for="cf-name" data-i18n="contact.f.name">Your name</label>
+              <input class="form-input" id="cf-name" name="name" placeholder="" required>
+            </div>
+            <div>
+              <label class="form-label" for="cf-phone" data-i18n="contact.f.phone">Phone / WhatsApp</label>
+              <input class="form-input" id="cf-phone" name="phone" type="tel" placeholder="+91 ..." required>
+            </div>
+            <div>
+              <label class="form-label" for="cf-type" data-i18n="contact.f.you">You are</label>
+              <select class="form-select" id="cf-type" name="type">
+                <option value="individual" data-i18n="contact.f.you.ind">Individual / family</option>
+                <option value="corporate" data-i18n="contact.f.you.corp">Insurance company / business</option>
+              </select>
+            </div>
+            <div>
+              <label class="form-label" for="cf-need" data-i18n="contact.f.need">Primary need</label>
+              <select class="form-select" id="cf-need" name="need">
+                <option value="claim" data-i18n="contact.f.need.claim">Claim guidance — help understanding the process</option>
+                <option value="decode" data-i18n="contact.f.need.decode">Policy decode</option>
+                <option value="compare" data-i18n="contact.f.need.compare">Plan comparison</option>
+                <option value="aware" data-i18n="contact.f.need.aware">Awareness session</option>
+                <option value="b2b" data-i18n="contact.f.need.b2b">Content services for business</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="form-label" data-i18n="contact.f.lang">Preferred language</label>
+            <div class="lang-pills">
+              <label><input type="radio" name="lang" value="english" checked><span class="dot"></span>English</label>
+              <label><input type="radio" name="lang" value="hindi"><span class="dot"></span><span lang="hi">हिंदी</span></label>
+              <label><input type="radio" name="lang" value="marathi"><span class="dot"></span><span lang="mr">मराठी</span></label>
+            </div>
+          </div>
+
+          <div>
+            <label class="form-label" for="cf-msg" data-i18n="contact.f.msg">Tell us what you need</label>
+            <textarea class="form-input" id="cf-msg" name="message" rows="4" data-i18n-ph="contact.f.msg.ph" placeholder="A few lines about your situation — we will take it from there."></textarea>
+          </div>
+
+          <div class="form-bottom">
+            <div class="note" data-i18n="contact.f.note">We never share your details with insurance companies or anyone else without your permission.</div>
+            <button type="submit" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+              <span data-i18n="contact.f.submit">Send my details</span>
+            </button>
+          </div>
+        </form>
+
+        <div class="form-success" id="form-success" style="display:none;">
+          <div class="ico-bubble">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#1E7A4D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+          </div>
+          <h3 data-i18n="contact.success.h">Thank you! We will be in touch — usually within a few hours.</h3>
+          <p style="margin:0; color: var(--color-ink-soft);" data-i18n="contact.success.p">Or WhatsApp us right now if it is urgent.</p>
+          <a class="btn btn-whatsapp" href="https://wa.me/919833720840" target="_blank" rel="noopener">
+            <img src="assets/whatsapp.svg" alt="" style="width:16px; height:16px; filter: brightness(0) invert(1);">
+            <span data-i18n="contact.success.wa">Open WhatsApp</span>
+          </a>
+          <button class="btn btn-ghost" type="button" id="reset-form" data-i18n="contact.success.again">Send another message</button>
+        </div>
+
+        <div class="contact-side">
+          <div class="reach-card">
+            <h3 data-i18n="contact.reach.h">Reach us directly</h3>
+            <div style="display:flex; flex-direction:column; gap:12px;">
+              <a href="tel:+919833720840"><span class="ico-tile"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>+91 98337 20840</a>
+              <a href="mailto:hello@offbeatservice.com"><span class="ico-tile"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="m22 6-10 7L2 6"/></svg></span>hello@offbeatservice.com</a>
+              <a href="#"><span class="ico-tile"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 7-8 12-8 12s-8-5-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2"/></svg></span>Pune, Maharashtra</a>
+            </div>
+            <a class="btn btn-whatsapp" href="https://wa.me/919833720840" target="_blank" rel="noopener" style="justify-content:center;">
+              <img src="assets/whatsapp.svg" alt="" style="width:16px; height:16px; filter: brightness(0) invert(1);">
+              <span data-i18n="contact.success.wa">Open WhatsApp</span>
+            </a>
+          </div>
+          <div class="hours-card">
+            <div class="lab" data-i18n="contact.reach.hours">Office hours</div>
+            <div class="h" data-i18n="contact.reach.hours.v">Mon — Sat · 10am to 7pm IST</div>
+            <div class="s" data-i18n="contact.reach.hours.s">On Sundays we reply on WhatsApp, just a little slower.</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section sunken">
+    <div class="container">
+      <div class="sec-head" style="margin-bottom:32px;">
+        <div class="eyebrow">Step by step</div>
+        <h2 class="title" data-i18n="contact.journey.title">Complete WhatsApp customer journey</h2>
+        <p class="lead" data-i18n="contact.journey.lead">This is the step-by-step journey every customer goes through — from first message to service delivery.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-stage">
+          <div class="num">1</div>
+          <h4 data-i18n="j.1.title">First contact</h4>
+          <span class="time" data-i18n="j.1.time">Instant</span>
+          <p data-i18n="j.1.body">Customer finds OffBeat Service through Instagram, website, or a friend's referral. Auto-greeting fires immediately on WhatsApp.</p>
+        </div>
+        <div class="timeline-stage">
+          <div class="num">2</div>
+          <h4 data-i18n="j.2.title">Understanding the need</h4>
+          <span class="time" data-i18n="j.2.time">Within 2 hours</span>
+          <p data-i18n="j.2.body">We reply within 2 hours and ask 4 simple questions: type of insurance, situation, urgency, and preferred language.</p>
+        </div>
+        <div class="timeline-stage">
+          <div class="num">3</div>
+          <h4 data-i18n="j.3.title">Service recommendation</h4>
+          <span class="time" data-i18n="j.3.time">Same day</span>
+          <p data-i18n="j.3.body">Based on your answers, we explain the right service, what we will deliver, and how much it costs. You decide if you want to proceed.</p>
+        </div>
+        <div class="timeline-stage">
+          <div class="num">4</div>
+          <h4 data-i18n="j.4.title">Payment</h4>
+          <span class="time" data-i18n="j.4.time">5 minutes</span>
+          <p data-i18n="j.4.body">We send a UPI payment link via WhatsApp (Razorpay / Google Pay / PhonePe). You pay; we confirm receipt.</p>
+        </div>
+        <div class="timeline-stage">
+          <div class="num">5</div>
+          <h4 data-i18n="j.5.title">Document collection</h4>
+          <span class="time" data-i18n="j.5.time">Same day</span>
+          <p data-i18n="j.5.body">You share your policy, claim form, bills — whatever you have — on WhatsApp. We save everything in secure storage.</p>
+        </div>
+        <div class="timeline-stage">
+          <div class="num">6</div>
+          <h4 data-i18n="j.6.title">Service delivery</h4>
+          <span class="time" data-i18n="j.6.time">24–48 hours</span>
+          <p data-i18n="j.6.body">We prepare your deliverable (summary, guide, comparison, or call) and walk you through it on WhatsApp. Clear, simple, in your language.</p>
+        </div>
+        <div class="timeline-stage">
+          <div class="num">7</div>
+          <h4 data-i18n="j.7.title">Follow-up</h4>
+          <span class="time" data-i18n="j.7.time">48 hours later</span>
+          <p data-i18n="j.7.body">48 hours after delivery, we check in to see if everything is clear. Happy clients are invited to leave a Google review or short testimonial.</p>
+        </div>
+        <div class="timeline-stage">
+          <div class="num">8</div>
+          <h4 data-i18n="j.8.title">Long-term relationship</h4>
+          <span class="time" data-i18n="j.8.time">Ongoing</span>
+          <p data-i18n="j.8.body">With your permission, we send useful reminders — renewal dates, seasonal tips, new educational content. Always reachable when you need us.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</section>
+
+</main>
+
+<!-- ============================ DISCLAIMER BANNER ============================ -->
+<div class="disclaimer-banner">
+  <div class="container">
+    <strong>Disclaimer:</strong> <span data-i18n="disclaimer.banner">OffBeat Service provides insurance education only. We are not IRDAI-registered and do not sell or recommend insurance products. Consult a licensed professional for insurance decisions.</span>
+  </div>
+</div>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="site">
+  <div class="container">
+    <div class="grid">
+      <div class="col brand">
+        <img src="assets/logo-white.svg" alt="OffBeat Service" style="height:34px; align-self:flex-start;">
+        <div class="brand-tagline">Simplify · Secure · Succeed</div>
+        <p data-i18n="footer.tagline">We make insurance easier to understand. Independent education for individuals. Content services for insurers.</p>
+        <span class="lang-badge sm inverse">
+          <span class="l active" data-lang="en">EN</span><span class="sep">|</span>
+          <span class="l" data-lang="hi">HI</span><span class="sep">|</span>
+          <span class="l" data-lang="mr">MR</span>
+        </span>
+      </div>
+      <div class="col">
+        <h6 data-i18n="footer.col.services">Services</h6>
+        <a href="#services" data-route="services" data-i18n="svc.claim.h">Claim guidance</a>
+        <a href="#services" data-route="services" data-i18n="svc.decode.h">Policy decode</a>
+        <a href="#services" data-route="services" data-i18n="svc.compare.h">Plan comparison</a>
+        <a href="#services" data-route="services" data-i18n="svc.content.h">Content services</a>
+      </div>
+      <div class="col">
+        <h6 data-i18n="footer.col.company">Company</h6>
+        <a href="#about" data-route="about" data-i18n="nav.about">About</a>
+        <a href="#vision" data-route="vision" data-i18n="nav.vision">Vision</a>
+        <a href="#problems" data-route="problems" data-i18n="nav.problems">Real Problems</a>
+        <a href="#faqs" data-route="faqs" data-i18n="nav.faqs">Insurance FAQs</a>
+        <a href="#contact" data-route="contact" data-i18n="nav.contact">Contact</a>
+      </div>
+      <div class="col reach">
+        <h6 data-i18n="footer.col.reach">Reach us</h6>
+        <a href="tel:+919833720840"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+91 98337 20840</a>
+        <a href="mailto:hello@offbeatservice.com"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="m22 6-10 7L2 6"/></svg>hello@offbeatservice.com</a>
+        <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 7-8 12-8 12s-8-5-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2"/></svg>Pune, Maharashtra</a>
+        <div class="socials">
+          <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="#fff"/></svg></a>
+          <a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="legal">
+      <div data-i18n="footer.copyright">© 2026 OffBeat Service. Insurance education and awareness.</div>
+      <div style="display:flex; gap:18px;">
+        <a href="#" data-i18n="footer.privacy">Privacy</a>
+        <a href="#" data-i18n="footer.terms">Terms</a>
+        <a href="#" data-i18n="footer.disclaimer">Disclaimer</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================ WHATSAPP FAB ============================ -->
+<div class="wa-wrap" id="wa-wrap">
+  <div class="wa-tooltip" data-i18n="wa.tooltip">Chat — EN · HI · MR</div>
+  <div class="wa-panel">
+    <div class="head">
+      <div class="av"><img src="assets/logo-mark.svg" alt=""></div>
+      <div style="flex:1;">
+        <div class="name" data-i18n="wa.name">OffBeat Service</div>
+        <div class="sub" data-i18n="wa.online">Typically replies in minutes</div>
+      </div>
+      <button class="wa-close" id="wa-close" type="button" aria-label="Close chat">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <div class="body">
+      <div class="bubble">
+        <div class="greeting" data-i18n="wa.greeting">Hi 👋</div>
+        <div style="margin-top:4px;" data-i18n="wa.sub">Ask us anything about insurance — we explain in simple language.</div>
+      </div>
+    </div>
+    <div class="actions">
+      <div class="wa-lang-pills">
+        <button class="active" data-lang="en">English</button>
+        <button class="deva" data-lang="hi" lang="hi">हिंदी</button>
+        <button class="deva" data-lang="mr" lang="mr">मराठी</button>
+      </div>
+      <a class="btn btn-whatsapp btn-sm" href="https://wa.me/919833720840" target="_blank" rel="noopener" style="justify-content:center;">
+        <img src="assets/whatsapp.svg" alt="" style="width:16px; height:16px; filter: brightness(0) invert(1);">
+        <span data-i18n="wa.cta">Open WhatsApp</span>
+      </a>
+    </div>
+  </div>
+  <button class="wa-fab" id="wa-fab" aria-label="Open WhatsApp chat">
+    <img src="assets/whatsapp.svg" alt="">
+  </button>
+</div>
+
+<!-- ============================ BLOG ARTICLE MODAL ============================ -->
+<div class="modal-overlay" id="article-modal" role="dialog" aria-modal="true" aria-labelledby="article-title">
+  <div class="modal-card">
+    <div class="m-head">
+      <div class="m-tag" id="article-tag"></div>
+      <h2 class="m-title" id="article-title"></h2>
+      <div class="m-meta" id="article-meta"></div>
+      <button class="modal-close" id="article-close" type="button" aria-label="Close article">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <div class="m-body" id="article-body"></div>
+    <div class="m-foot">
+      <div class="note" data-i18n="article.note">Educational content only — not financial or insurance advice.</div>
+      <a class="btn btn-primary btn-sm" href="#contact" data-route="contact" data-article-cta>
+        <span data-i18n="article.cta">Ask us about this</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<script src="i18n.js"></script>
+
+</body>
+</html>

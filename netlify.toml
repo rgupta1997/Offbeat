@@ -1,0 +1,12 @@
+# Netlify deploy config — static site, no build step.
+# The live site lives in the offbeatservice/ folder.
+[build]
+  publish = "offbeatservice"
+  command = ""
+
+# Static SPA: keep hash routing working and serve assets directly.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

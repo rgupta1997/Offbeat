@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Netlify
+.netlify/
+
+# Deploy artifacts (the drag-and-drop zip is generated, not source)
+*.zip
+
+# Local env
+.env
+.env.*

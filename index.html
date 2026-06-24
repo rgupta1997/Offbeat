@@ -1,0 +1,1334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>offbeat service — insurance, in plain English.</title>
+<meta name="description" content="Independent insurance advisory for individuals and language-transformation consulting for insurers. Based in Maharashtra. EN · HI · MR.">
+<link rel="icon" href="assets/logo-mark.svg">
+<link rel="stylesheet" href="colors_and_type.css">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { background: var(--bg-page); color: var(--fg-1); }
+
+  /* Layout */
+  .container { max-width: var(--container-max); margin: 0 auto; padding: 0 var(--container-pad); }
+  .section { padding: 80px 0; }
+  .section.tight { padding: 48px 0; }
+  .section.sunken { background: var(--bg-sunken); }
+  .section.dark { background: var(--bg-dark); color: #fff; }
+  @media (max-width: 720px) {
+    .section { padding: 56px 0; }
+    .section.tight { padding: 32px 0; }
+  }
+
+  /* Page switcher */
+  .page { display: none; }
+  .page.active { display: block; }
+
+  /* Header */
+  header.site {
+    position: sticky; top: 0; z-index: 50; height: 72px;
+    background: rgba(250, 246, 239, 0.85);
+    -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--color-line);
+  }
+  header.site .container { height: 100%; display: flex; align-items: center; gap: 24px; }
+  header.site nav { display: flex; gap: 24px; margin-left: 8px; }
+  header.site nav a {
+    color: var(--color-ink-soft); text-decoration: none; font-weight: 700; font-size: 15px;
+    position: relative; padding: 4px 0;
+  }
+  header.site nav a.active { color: var(--color-navy-800); }
+  header.site nav a.active::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: -10px; height: 8px;
+    background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 8' preserveAspectRatio='none' fill='none'><path d='M0 4 Q 15 0, 30 4 T 60 4 T 90 4 T 120 4' stroke='%23F26B3A' stroke-width='1.6' fill='none' stroke-linecap='round'/></svg>") center/100% 100% no-repeat;
+  }
+  header.site .spacer { flex: 1; }
+  header.site .burger { display: none; border: 0; background: transparent; padding: 8px; cursor: pointer; }
+  @media (max-width: 880px) {
+    header.site { height: 64px; }
+    header.site nav, header.site .lang-badge, header.site .btn-cta { display: none; }
+    header.site .burger { display: inline-flex; }
+  }
+
+  /* Logo */
+  .logo-link { display: flex; align-items: center; }
+  .logo-link img { height: 30px; }
+  @media (max-width: 880px) { .logo-link img { height: 26px; } }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-family: var(--font-body); font-weight: 700; font-size: 15px;
+    border-radius: 12px; cursor: pointer; border: 0; padding: 12px 22px;
+    text-decoration: none; white-space: nowrap;
+    transition: all 180ms var(--ease-house);
+  }
+  .btn-primary { background: var(--color-orange-500); color: #fff; }
+  .btn-primary:hover { background: var(--color-orange-600); }
+  .btn-primary:active { transform: scale(0.98); background: var(--color-orange-700); }
+  .btn-secondary {
+    background: transparent; color: var(--color-navy-800);
+    border: 1.5px solid var(--color-navy-800); padding: 10.5px 20.5px;
+  }
+  .btn-secondary:hover { background: rgba(14,42,71,0.08); }
+  .btn-whatsapp { background: #25D366; color: #fff; padding: 12px 20px; }
+  .btn-whatsapp:hover { background: #1da851; }
+  .btn-ghost { background: transparent; color: var(--color-navy-800); text-decoration: underline; padding: 10px 12px; }
+  .btn-sm { padding: 8px 16px; font-size: 14px; border-radius: 10px; }
+  .btn-sm.btn-secondary { padding: 6.5px 14.5px; }
+  .btn-lg { padding: 15px 28px; font-size: 16px; border-radius: 14px; }
+  .btn-lg.btn-secondary { padding: 13.5px 26.5px; }
+
+  /* Language badge */
+  .lang-badge {
+    display: inline-flex; align-items: center; padding: 7px 12px; gap: 10px;
+    background: rgba(14,42,71,0.04); border: 1px solid var(--color-line); border-radius: 6px;
+    font-family: var(--font-body); font-weight: 700; font-size: 12px; letter-spacing: 0.04em;
+  }
+  .lang-badge.sm { padding: 5px 10px; gap: 8px; font-size: 11px; }
+  .lang-badge.inverse { background: rgba(255,255,255,0.10); border-color: rgba(255,255,255,0.18); color: #fff; }
+  .lang-badge .l { color: var(--color-navy-800); }
+  .lang-badge.inverse .l { color: #fff; }
+  .lang-badge .l.active { color: var(--color-orange-500); }
+  .lang-badge .sep { opacity: 0.22; color: var(--color-navy-800); }
+  .lang-badge.inverse .sep { opacity: 0.4; color: #fff; }
+
+  /* Section header */
+  .sec-head { display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+  .sec-head .title {
+    font-family: var(--font-display); font-weight: 700;
+    font-size: clamp(28px, 4vw, 44px); line-height: 1.1; letter-spacing: -0.02em;
+    color: var(--color-navy-800); margin: 0;
+  }
+  .sec-head .lead { font-size: 18px; line-height: 1.55; color: var(--color-ink-soft); max-width: 640px; margin: 0; }
+  .sec-head.dark .title { color: #fff; }
+  .sec-head.dark .lead { color: rgba(255,255,255,0.78); }
+
+  /* Hero */
+  .hero { padding: 80px 0 96px; overflow: hidden; }
+  @media (max-width: 880px) { .hero { padding: 40px 0 56px; } }
+  .hero .row { display: grid; grid-template-columns: 1.15fr 1fr; gap: 64px; align-items: center; }
+  @media (max-width: 880px) { .hero .row { grid-template-columns: 1fr; gap: 32px; } }
+  .hero .copy { display: flex; flex-direction: column; gap: 28px; }
+  @media (max-width: 880px) { .hero .copy { gap: 20px; } }
+  .hero h1 {
+    font-family: var(--font-display); font-weight: 700;
+    font-size: clamp(48px, 6vw, 72px); line-height: 1.02;
+    letter-spacing: -0.025em; color: var(--color-navy-800); margin: 0;
+  }
+  @media (max-width: 880px) { .hero h1 { font-size: clamp(36px, 10vw, 48px); } }
+  .hero h1 .accent { color: var(--color-orange-500); position: relative; white-space: nowrap; }
+  .hero h1 .accent::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: -6px; height: 10px;
+    background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 10' preserveAspectRatio='none' fill='none'><path d='M0 5 Q 25 0, 50 5 T 100 5 T 150 5 T 200 5' stroke='%23F26B3A' stroke-width='2' fill='none' stroke-linecap='round'/></svg>") center/100% 100% no-repeat;
+  }
+  .hero .lead { font-size: 19px; line-height: 1.55; color: var(--color-ink-soft); margin: 0; max-width: 540px; }
+  @media (max-width: 880px) { .hero .lead { font-size: 17px; } }
+  .hero .pills { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 4px; }
+  .hero .pill { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--color-ink-soft); }
+  .new-pill {
+    display: inline-flex; align-items: center; gap: 10px; align-self: flex-start;
+    padding: 6px 12px 6px 6px; background: rgba(43,181,166,0.12); border-radius: 999px;
+    font-weight: 700; font-size: 13px; color: var(--color-teal-700);
+  }
+  .new-pill .tag { padding: 3px 8px; background: var(--color-teal-500); color: #fff; border-radius: 999px; font-size: 11px; }
+
+  .hero-card-stack { position: relative; height: 480px; }
+  @media (max-width: 880px) { .hero-card-stack { display: none; } }
+  .hero-card-policy {
+    position: absolute; right: 0; top: 24px; width: 360px; height: 420px;
+    background: #fff; border-radius: 20px; box-shadow: var(--shadow-2); border: 1px solid var(--color-line);
+    padding: 28px; display: flex; flex-direction: column; gap: 16px; transform: rotate(2deg);
+  }
+  .hero-card-policy .eyebrow-lite {
+    font-size: 11px; font-weight: 700; color: var(--fg-3); letter-spacing: 0.12em; text-transform: uppercase;
+  }
+  .hero-card-policy .body { font-size: 15px; line-height: 1.5; color: var(--color-ink-soft); }
+  .hero-card-policy .meta { font-size: 11px; color: var(--fg-4); }
+  .hero-card-plain {
+    position: absolute; left: 0; bottom: 24px; width: 320px; min-height: 220px;
+    background: var(--color-orange-100); border-radius: 20px; border: 2px solid var(--color-orange-500);
+    box-shadow: var(--shadow-2); padding: 24px; display: flex; flex-direction: column; gap: 12px;
+    transform: rotate(-3deg);
+  }
+  .chip {
+    padding: 4px 8px; background: var(--color-orange-500); color: #fff; border-radius: 4px;
+    font-size: 10px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; align-self: flex-start;
+  }
+  .hero-card-plain .msg {
+    font-family: var(--font-display); font-weight: 700; font-size: 22px; line-height: 1.2;
+    color: var(--color-navy-800);
+  }
+  .hero-badge {
+    position: absolute; right: -8px; bottom: 60px; background: #fff;
+    border-radius: 999px; padding: 10px 14px; box-shadow: var(--shadow-2);
+    display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 13px; color: var(--color-navy-800);
+  }
+
+  .hero-mobile-card { display: none; }
+  @media (max-width: 880px) {
+    .hero-mobile-card {
+      display: flex; flex-direction: column; gap: 10px;
+      background: var(--color-orange-100); border-radius: 20px;
+      border: 2px solid var(--color-orange-500); padding: 20px;
+    }
+    .hero-mobile-card .msg {
+      font-family: var(--font-display); font-weight: 700; font-size: 20px; line-height: 1.2; color: var(--color-navy-800);
+    }
+  }
+
+  /* Service cards grid */
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  @media (max-width: 880px) {
+    .grid-3, .grid-2 { grid-template-columns: 1fr; }
+    .grid-4 { grid-template-columns: 1fr 1fr; }
+  }
+
+  .service-card {
+    padding: 28px; background: #fff; border-radius: 16px; border: 1px solid var(--color-line);
+    box-shadow: var(--shadow-1); display: flex; flex-direction: column; gap: 16px;
+    transition: all 180ms var(--ease-house); cursor: pointer; height: 100%;
+  }
+  .service-card:hover, .service-card.raised { box-shadow: var(--shadow-2); transform: translateY(-2px); }
+  .service-card .top { display: flex; align-items: flex-start; justify-content: space-between; }
+  .service-card img { height: 96px; }
+  .service-card h3 { font-size: 22px; letter-spacing: -0.01em; line-height: 1.15; color: var(--color-navy-800); margin: 0; }
+  .service-card p { font-size: 15px; line-height: 1.55; color: var(--color-ink-soft); margin: 0; flex: 1; }
+  .service-card a.more {
+    align-self: flex-start; display: inline-flex; align-items: center; gap: 6px;
+    font-weight: 700; font-size: 14px; color: var(--color-navy-800);
+    text-decoration: underline; text-underline-offset: 3px;
+  }
+  .acc-pill {
+    padding: 4px 10px; border-radius: 999px; font-size: 11px; font-weight: 700;
+    letter-spacing: 0.08em; text-transform: uppercase;
+  }
+  .acc-pill.b2c { background: rgba(242,107,58,0.14); color: var(--color-orange-700); }
+  .acc-pill.b2b { background: rgba(43,181,166,0.14); color: var(--color-teal-700); }
+
+  /* Jargon swap */
+  .jargon-row { display: grid; grid-template-columns: 1fr 40px 1fr; gap: 16px; align-items: center; margin-bottom: 18px; }
+  @media (max-width: 880px) { .jargon-row { grid-template-columns: 1fr; gap: 12px; } }
+  .jargon-row .from, .jargon-row .to { padding: 20px 22px; border-radius: 12px; display: flex; flex-direction: column; gap: 8px; }
+  .jargon-row .from { background: var(--bg-sunken); }
+  .jargon-row .from .label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-navy-500); }
+  .jargon-row .from .text { font-size: 16px; line-height: 1.5; color: var(--color-ink-soft); }
+  .jargon-row .to { background: var(--color-orange-100); border: 1.5px solid var(--color-orange-500); }
+  .jargon-row .to .label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-orange-700); }
+  .jargon-row .to .text { font-family: var(--font-display); font-weight: 600; font-size: 17px; line-height: 1.4; color: var(--color-navy-800); }
+  .jargon-row .arrow { display: flex; justify-content: center; }
+  @media (max-width: 880px) { .jargon-row .arrow svg { transform: rotate(90deg); } }
+
+  /* Steps */
+  .step-row {
+    display: grid; grid-template-columns: 64px 1fr auto; gap: 24px; align-items: start;
+    padding: 28px 0; border-top: 1px solid var(--color-line);
+  }
+  @media (max-width: 880px) { .step-row { grid-template-columns: 40px 1fr; gap: 16px; padding: 20px 0; } }
+  .step-num {
+    width: 64px; height: 64px; border-radius: 16px;
+    background: var(--color-navy-800); color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--font-display); font-weight: 700; font-size: 24px; letter-spacing: -0.02em;
+  }
+  @media (max-width: 880px) { .step-num { width: 40px; height: 40px; border-radius: 12px; font-size: 18px; } }
+  .step-body h3 { font-size: 24px; letter-spacing: -0.01em; color: var(--color-navy-800); margin: 0; }
+  @media (max-width: 880px) { .step-body h3 { font-size: 20px; } }
+  .step-body p { font-size: 16px; line-height: 1.55; color: var(--color-ink-soft); margin: 8px 0 0; max-width: 560px; }
+  .step-ico { padding: 14px; background: var(--bg-sunken); border-radius: 14px; align-self: start; }
+  @media (max-width: 880px) { .step-ico { display: none; } }
+
+  /* Quote */
+  .quote-block {
+    padding: 48px; border-radius: 24px; display: flex; flex-direction: column; gap: 24px;
+    position: relative; overflow: hidden;
+  }
+  @media (max-width: 880px) { .quote-block { padding: 28px; } }
+  .quote-block.navy { background: var(--color-navy-800); color: #fff; }
+  .quote-block.orange { background: var(--color-orange-100); color: var(--color-navy-800); }
+  .quote-block blockquote {
+    margin: 0; font-family: var(--font-display); font-weight: 600;
+    font-size: 30px; line-height: 1.3; letter-spacing: -0.015em; max-width: 900px;
+  }
+  @media (max-width: 880px) { .quote-block blockquote { font-size: 22px; } }
+  .quote-author { display: flex; align-items: center; gap: 12px; margin-top: 8px; }
+  .avatar {
+    width: 44px; height: 44px; border-radius: 999px;
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--font-display); font-weight: 700; font-size: 16px;
+  }
+  .quote-block.navy .avatar { background: rgba(255,255,255,0.10); color: #fff; }
+  .quote-block.orange .avatar { background: rgba(14,42,71,0.10); color: var(--color-navy-800); }
+  .quote-name { font-weight: 700; font-size: 15px; }
+  .quote-role { font-size: 13px; }
+  .quote-block.navy .quote-role { color: rgba(255,255,255,0.78); }
+  .quote-block.orange .quote-role { color: var(--color-ink-soft); }
+
+  /* CTA band */
+  .cta-band {
+    background: var(--color-orange-100); border: 2px solid var(--color-orange-500); border-radius: 24px;
+    padding: 48px; display: flex; flex-direction: row; gap: 24px;
+    align-items: center; justify-content: space-between;
+  }
+  .cta-band.teal { background: var(--color-teal-100); border: 0; }
+  @media (max-width: 880px) { .cta-band { flex-direction: column; align-items: flex-start; padding: 28px; } }
+  .cta-band h3 {
+    font-family: var(--font-display); font-weight: 700; font-size: 32px; letter-spacing: -0.02em;
+    line-height: 1.15; color: var(--color-navy-800); margin: 0; max-width: 560px;
+  }
+  @media (max-width: 880px) { .cta-band h3 { font-size: 24px; } }
+  .cta-band p { font-size: 16px; color: var(--color-ink-soft); margin: 8px 0 0; }
+
+  /* Wave divider */
+  .wave { width: 100%; overflow: hidden; padding: 24px 0; display: flex; justify-content: center; }
+  .wave svg { width: 100%; max-width: 1080px; height: 18px; }
+
+  /* Value cards (about) */
+  .value-card {
+    background: #fff; border-radius: 16px; border: 1px solid var(--color-line); padding: 28px;
+    display: flex; flex-direction: column; gap: 12px;
+  }
+  .value-card .num { font-family: var(--font-display); font-weight: 700; font-size: 18px; color: var(--color-orange-500); letter-spacing: 0.04em; }
+  .value-card h3 { font-size: 22px; letter-spacing: -0.01em; color: var(--color-navy-800); margin: 0; }
+  .value-card p { font-size: 15px; line-height: 1.55; color: var(--color-ink-soft); margin: 0; }
+
+  /* Stats */
+  .stat { display: flex; flex-direction: column; gap: 4px; }
+  .stat .n { font-family: var(--font-display); font-weight: 700; font-size: 36px; letter-spacing: -0.02em; color: var(--color-navy-800); }
+  .stat .l { font-size: 14px; color: var(--color-ink-soft); }
+
+  /* Category cards (individuals) */
+  .cat-card {
+    background: #fff; border-radius: 14px; border: 1px solid var(--color-line); padding: 20px;
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  .cat-card .ico {
+    width: 44px; height: 44px; border-radius: 12px; background: var(--color-orange-100);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .cat-card .name { font-family: var(--font-display); font-weight: 600; font-size: 18px; color: var(--color-navy-800); }
+  .cat-card .sub { font-size: 13px; color: var(--color-ink-soft); }
+
+  /* Insurers dark hero card */
+  .ins-hero { background: var(--color-navy-800); color: #fff; padding: 96px 0 80px; }
+  @media (max-width: 880px) { .ins-hero { padding: 56px 0; } }
+  .ins-hero .row { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: center; }
+  @media (max-width: 880px) { .ins-hero .row { grid-template-columns: 1fr; } }
+  .ins-hero h1 {
+    font-family: var(--font-display); font-weight: 700;
+    font-size: clamp(44px, 6vw, 64px); letter-spacing: -0.025em; line-height: 1.05; margin: 0;
+  }
+  @media (max-width: 880px) { .ins-hero h1 { font-size: clamp(32px, 9vw, 44px); } }
+  .ins-hero h1 .ok { color: var(--color-teal-500); }
+  .ins-hero .lead { font-size: 18px; color: rgba(255,255,255,0.78); line-height: 1.55; margin: 0; max-width: 600px; }
+  .ins-sample {
+    background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.10); border-radius: 20px;
+    padding: 28px; display: flex; flex-direction: column; gap: 16px;
+  }
+  .ins-sample .lab { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+  .ins-sample .lab.teal { color: var(--color-teal-500); }
+  .ins-sample .lab.orange { color: var(--color-orange-500); }
+  .ins-sample .before { font-size: 14px; line-height: 1.5; color: rgba(255,255,255,0.7); text-decoration: line-through; }
+  .ins-sample .div { height: 1px; background: rgba(255,255,255,0.10); }
+  .ins-sample .after { font-family: var(--font-display); font-weight: 600; font-size: 18px; line-height: 1.35; }
+
+  .biz-card {
+    background: #fff; border-radius: 20px; border: 1px solid var(--color-line); padding: 32px;
+    display: flex; flex-direction: column; gap: 16px; box-shadow: var(--shadow-1);
+  }
+  .biz-card .ico-wrap {
+    width: 52px; height: 52px; border-radius: 14px; background: var(--color-teal-100);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .biz-card h3 { font-size: 24px; letter-spacing: -0.015em; color: var(--color-navy-800); margin: 0; }
+  .biz-card p { font-size: 15px; line-height: 1.55; color: var(--color-ink-soft); margin: 0; }
+  .biz-card .row-ico { display: flex; align-items: center; gap: 12px; }
+
+  /* Bullets */
+  .bullets { display: flex; flex-direction: column; gap: 8px; margin-top: 4px; }
+  .bullets .b { display: flex; align-items: flex-start; gap: 8px; font-size: 14px; color: var(--color-ink-soft); }
+
+  /* Contact form */
+  .form-card {
+    background: #fff; border-radius: 20px; padding: 32px; border: 1px solid var(--color-line);
+    box-shadow: var(--shadow-1); display: flex; flex-direction: column; gap: 18px;
+  }
+  @media (max-width: 880px) { .form-card { padding: 24px; } }
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 18px; }
+  @media (max-width: 880px) { .form-grid { grid-template-columns: 1fr; } }
+  .form-label { display: block; font-size: 13px; font-weight: 700; color: var(--color-ink); margin-bottom: 6px; }
+  .form-input, .form-select {
+    width: 100%; padding: 12px 14px; background: #fff;
+    border: 1px solid var(--color-line); border-radius: 8px;
+    font-family: var(--font-body); font-size: 15px; color: var(--color-ink);
+    outline: none; transition: border-color 120ms var(--ease-house);
+  }
+  .form-input:focus, .form-select:focus { border-color: var(--color-orange-500); }
+  textarea.form-input { resize: vertical; }
+  .form-select { appearance: none; -webkit-appearance: none; background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%234A6789' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'><path d='m6 9 6 6 6-6'/></svg>"); background-repeat: no-repeat; background-position: right 12px center; padding-right: 40px; }
+  .lang-pills { display: flex; gap: 8px; flex-wrap: wrap; }
+  .lang-pills label {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 10px 14px; border: 1.5px solid var(--color-line); background: #fff;
+    border-radius: 999px; cursor: pointer; font-weight: 700; font-size: 14px; color: var(--color-navy-800);
+    transition: all 120ms var(--ease-house);
+  }
+  .lang-pills input { display: none; }
+  .lang-pills input:checked + .dot {
+    border-color: var(--color-orange-500);
+    background: radial-gradient(var(--color-orange-500) 35%, transparent 38%);
+  }
+  .lang-pills input:checked ~ * { }
+  .lang-pills label:has(input:checked) { border-color: var(--color-orange-500); background: var(--color-orange-100); }
+  .lang-pills .dot {
+    width: 14px; height: 14px; border-radius: 999px;
+    border: 2px solid rgba(14,42,71,0.25); box-sizing: border-box;
+    transition: all 120ms var(--ease-house);
+  }
+  .form-bottom { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 4px; }
+  .form-bottom .note { font-size: 12px; color: var(--color-navy-500); max-width: 360px; }
+
+  .contact-side { display: flex; flex-direction: column; gap: 16px; }
+  .reach-card {
+    background: var(--color-navy-800); color: #fff; border-radius: 20px; padding: 24px;
+    display: flex; flex-direction: column; gap: 16px;
+  }
+  .reach-card h3 { font-family: var(--font-display); font-weight: 700; font-size: 20px; letter-spacing: -0.01em; margin: 0; }
+  .reach-card a { color: #fff; text-decoration: none; font-size: 15px; display: flex; align-items: center; gap: 12px; }
+  .reach-card .ico-tile {
+    width: 36px; height: 36px; border-radius: 10px; background: rgba(255,255,255,0.10);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .hours-card {
+    background: var(--color-orange-100); border-radius: 16px; padding: 20px;
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  .hours-card .lab { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-orange-700); }
+  .hours-card .h { font-family: var(--font-display); font-weight: 600; font-size: 17px; color: var(--color-navy-800); }
+  .hours-card .s { font-size: 14px; color: var(--color-ink-soft); }
+
+  .contact-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 32px; }
+  @media (max-width: 880px) { .contact-grid { grid-template-columns: 1fr; } }
+
+  /* Form success */
+  .form-success {
+    background: #fff; border-radius: 20px; padding: 40px;
+    border: 1px solid var(--color-line); box-shadow: var(--shadow-1);
+    display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center;
+  }
+  .form-success .ico-bubble {
+    width: 64px; height: 64px; border-radius: 999px;
+    background: rgba(43,181,166,0.14);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .form-success h3 { font-family: var(--font-display); font-weight: 700; font-size: 24px; margin: 0; color: var(--color-navy-800); }
+
+  /* Footer */
+  footer.site { background: var(--color-navy-900); color: #fff; padding: 64px 0 40px; }
+  @media (max-width: 880px) { footer.site { padding: 48px 0 32px; } }
+  footer.site .grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 48px; }
+  @media (max-width: 880px) { footer.site .grid { grid-template-columns: 1fr; gap: 32px; } }
+  footer.site h6 {
+    font-family: var(--font-body); font-size: 12px; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 0.12em; color: rgba(255,255,255,0.5); margin: 0;
+  }
+  footer.site .col { display: flex; flex-direction: column; gap: 12px; }
+  footer.site .col.brand { gap: 18px; }
+  footer.site .col.brand p { font-size: 14px; color: rgba(255,255,255,0.7); line-height: 1.55; max-width: 320px; margin: 0; }
+  footer.site a { color: #fff; text-decoration: none; font-size: 15px; }
+  footer.site .reach a { display: flex; align-items: center; gap: 10px; }
+  .socials { display: flex; gap: 10px; margin-top: 8px; }
+  .socials a {
+    width: 36px; height: 36px; border-radius: 10px;
+    background: rgba(255,255,255,0.10); display: flex; align-items: center; justify-content: center;
+  }
+  footer.site .legal {
+    margin-top: 40px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.10);
+    display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;
+    font-size: 13px; color: rgba(255,255,255,0.55);
+  }
+  footer.site .legal a { color: rgba(255,255,255,0.55); }
+
+  /* WhatsApp FAB */
+  .wa-wrap { position: fixed; right: 24px; bottom: 24px; z-index: 60; display: flex; flex-direction: column; align-items: flex-end; gap: 12px; }
+  @media (max-width: 880px) { .wa-wrap { right: 16px; bottom: 16px; } }
+  .wa-tooltip {
+    background: #fff; padding: 8px 14px; border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(14,42,71,0.14);
+    font-weight: 700; font-size: 13px; color: var(--color-navy-800);
+    animation: bob 3s ease-in-out infinite;
+  }
+  @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+  .wa-fab {
+    width: 56px; height: 56px; border-radius: 999px;
+    background: #25D366; border: 0; cursor: pointer;
+    box-shadow: var(--shadow-fab);
+    display: flex; align-items: center; justify-content: center;
+    transition: transform 180ms var(--ease-house);
+  }
+  .wa-fab:hover { transform: rotate(8deg) scale(1.04); }
+  .wa-fab img { width: 30px; height: 30px; filter: brightness(0) invert(1); }
+
+  .wa-panel {
+    display: none;
+    width: 320px; background: #fff; border-radius: 16px;
+    box-shadow: 0 24px 60px rgba(14,42,71,0.22);
+    overflow: hidden; border: 1px solid var(--color-line);
+  }
+  .wa-wrap.open .wa-panel { display: block; }
+  .wa-wrap.open .wa-tooltip { display: none; }
+  .wa-panel .head {
+    background: #075E54; color: #fff; padding: 14px 16px;
+    display: flex; align-items: center; gap: 12px;
+  }
+  .wa-panel .head .av {
+    width: 40px; height: 40px; border-radius: 999px; background: rgba(255,255,255,0.15);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .wa-panel .head .av img { width: 32px; height: 32px; }
+  .wa-panel .head .name { font-family: var(--font-display); font-weight: 700; font-size: 14px; }
+  .wa-panel .head .sub { font-size: 11px; opacity: 0.8; }
+  .wa-panel .body {
+    padding: 16px; background: #ECE5DD;
+    background-image: radial-gradient(rgba(0,0,0,0.04) 1px, transparent 1px);
+    background-size: 12px 12px;
+  }
+  .wa-panel .bubble {
+    background: #fff; padding: 12px; border-radius: 12px; border-top-left-radius: 4px;
+    box-shadow: 0 1px 1px rgba(0,0,0,0.06); font-size: 14px; color: #08172A; line-height: 1.45;
+  }
+  .wa-panel .bubble .greeting { font-weight: 700; }
+  .wa-panel .actions { padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+  .wa-lang-pills { display: flex; gap: 6px; }
+  .wa-lang-pills button {
+    flex: 1; padding: 8px 6px; border-radius: 8px; cursor: pointer;
+    border: 1px solid var(--color-line); background: #fff;
+    font-family: var(--font-body); font-weight: 700; font-size: 12px; color: var(--color-navy-800);
+  }
+  .wa-lang-pills button.deva { font-family: var(--font-deva); }
+  .wa-lang-pills button.active { border: 1.5px solid var(--color-orange-500); background: var(--color-orange-100); }
+
+  /* Mobile menu */
+  .mobile-menu {
+    display: none; position: fixed; inset: 0; z-index: 100;
+    background: var(--bg-page); flex-direction: column;
+  }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu .top { height: 64px; padding: 0 16px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--color-line); }
+  .mobile-menu .links { padding: 24px 16px; display: flex; flex-direction: column; gap: 4px; }
+  .mobile-menu .links a {
+    padding: 16px 8px; font-family: var(--font-display); font-weight: 600; font-size: 22px;
+    color: var(--color-navy-800); text-decoration: none; border-bottom: 1px solid var(--color-line);
+  }
+  .mobile-menu .tail { margin-top: 24px; display: flex; flex-direction: column; gap: 12px; padding: 0 16px; }
+
+  /* Page hero (interior) */
+  .page-hero { padding: 72px 0 56px; }
+  @media (max-width: 880px) { .page-hero { padding: 40px 0 32px; } }
+  .page-hero .container { max-width: 820px; display: flex; flex-direction: column; gap: 20px; }
+  .page-hero h1 {
+    font-family: var(--font-display); font-weight: 700;
+    font-size: clamp(44px, 6vw, 64px); letter-spacing: -0.025em; line-height: 1.05;
+    color: var(--color-navy-800); margin: 0;
+  }
+  @media (max-width: 880px) { .page-hero h1 { font-size: clamp(34px, 9vw, 44px); } }
+  .page-hero .lead { font-size: 18px; color: var(--color-ink-soft); line-height: 1.55; max-width: 640px; margin: 0; }
+
+  /* Tag chip in cards */
+  .tag-chip {
+    padding: 3px 8px; border-radius: 4px; background: var(--color-orange-100); color: var(--color-orange-700);
+    font-size: 10px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="container">
+    <a href="#home" class="logo-link" data-route="home"><img src="assets/logo.svg" alt="offbeat service"></a>
+    <nav>
+      <a href="#individuals" data-route="individuals">For individuals</a>
+      <a href="#insurers" data-route="insurers">For insurers</a>
+      <a href="#about" data-route="about">About</a>
+    </nav>
+    <div class="spacer"></div>
+    <span class="lang-badge sm" aria-label="EN HI MR">
+      <span class="l active">EN</span><span class="sep">|</span>
+      <span class="l">HI</span><span class="sep">|</span>
+      <span class="l">MR</span>
+    </span>
+    <a class="btn btn-primary btn-sm btn-cta" href="#contact" data-route="contact">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Talk to a human
+    </a>
+    <button class="burger" aria-label="open menu" onclick="document.querySelector('.mobile-menu').classList.add('open')">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0E2A47" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu">
+  <div class="top">
+    <img src="assets/logo.svg" alt="" style="height: 26px;">
+    <button aria-label="close" style="border:0;background:transparent;padding:8px;cursor:pointer" onclick="document.querySelector('.mobile-menu').classList.remove('open')">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#0E2A47" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+    </button>
+  </div>
+  <div class="links">
+    <a href="#individuals" data-route="individuals">For individuals</a>
+    <a href="#insurers" data-route="insurers">For insurers</a>
+    <a href="#about" data-route="about">About</a>
+  </div>
+  <div class="tail">
+    <span class="lang-badge"><span class="l active">EN</span><span class="sep">|</span><span class="l">HI</span><span class="sep">|</span><span class="l">MR</span></span>
+    <a class="btn btn-primary btn-lg" href="#contact" data-route="contact" style="justify-content: center;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Talk to a human
+    </a>
+  </div>
+</div>
+
+<main>
+
+<!-- ============================ HOME ============================ -->
+<section class="page active" id="home">
+
+  <section class="hero">
+    <div class="container">
+      <div class="row">
+        <div class="copy">
+          <span class="new-pill"><span class="tag">NEW</span>Now consulting in EN · HI · MR</span>
+          <h1>Insurance,<br>but <span class="accent">in plain English</span>.</h1>
+          <p class="lead">We help you pick the right policy, fight for fair claims, and finally understand the fine print. Independent. No commission games. Available in English, Hindi and Marathi.</p>
+          <div style="display:flex; flex-wrap:wrap; gap:12px; margin-top:4px;">
+            <a href="#contact" data-route="contact" class="btn btn-primary btn-lg">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Talk to a human
+            </a>
+            <a href="#individuals" data-route="individuals" class="btn btn-secondary btn-lg">
+              See how we help
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+          <div class="pills">
+            <span class="pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#259B8E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+              IRDAI-licensed advisors
+            </span>
+            <span class="pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#259B8E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+              No commission · only your fees
+            </span>
+            <span class="pill">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#259B8E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+              Maharashtra-based
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-card-stack">
+          <div class="hero-card-policy">
+            <div class="eyebrow-lite">Your policy says</div>
+            <div class="body">&ldquo;The Insured shall intimate the Insurer of any loss or damage within seven (7) days of occurrence, failing which the claim may be repudiated.&rdquo;</div>
+            <div style="flex:1"></div>
+            <div class="meta">page 14 of 32 · Motor TP, clause 4.2</div>
+          </div>
+          <div class="hero-card-plain">
+            <span class="chip">In plain English</span>
+            <div class="msg">Tell us within a week. Even a WhatsApp ping counts.</div>
+          </div>
+          <div class="hero-badge">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F26B3A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.5 3.5L7 8l3.5 1.5L12 13l1.5-3.5L17 8l-3.5-1.5z"/><path d="M18 14l-.5 1.5L16 16l1.5.5.5 1.5.5-1.5 1.5-.5-1.5-.5z"/><path d="M6 18l-.5 1.5L4 20l1.5.5.5 1.5.5-1.5L8 20l-1.5-.5z"/></svg>
+            1,200+ policies decoded
+          </div>
+        </div>
+
+        <div class="hero-mobile-card">
+          <span class="chip">In plain English</span>
+          <div class="msg">Tell us within a week. Even a WhatsApp ping counts.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding: 40px 0 96px">
+    <div class="container" style="display:flex; flex-direction:column; gap:48px;">
+      <div class="sec-head">
+        <div class="eyebrow">What we do</div>
+        <h2 class="title">Two sides of the same problem.</h2>
+        <p class="lead">For policyholders, we make insurance honest. For insurers, we make it understood. Same craft, two audiences.</p>
+      </div>
+      <div class="grid-3">
+
+        <div class="service-card" data-route="individuals">
+          <div class="top">
+            <img src="assets/illus-selection.svg" alt="">
+            <span class="acc-pill b2c">B2C</span>
+          </div>
+          <h3>Need-based selection</h3>
+          <p>A plan that fits you — not the other way around. Independent advice. No commission games.</p>
+          <a href="#individuals" data-route="individuals" class="more">See how we choose
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="service-card raised" data-route="individuals">
+          <div class="top">
+            <img src="assets/illus-claim.svg" alt="">
+            <span class="acc-pill b2c">B2C</span>
+          </div>
+          <h3>Claim assistance</h3>
+          <p>We sit with you from the FIR to the final settlement — Motor, Health, Marine. End-to-end.</p>
+          <a href="#individuals" data-route="individuals" class="more">See the process
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="service-card" data-route="insurers">
+          <div class="top">
+            <img src="assets/illus-b2b.svg" alt="">
+            <span class="acc-pill b2b">B2B</span>
+          </div>
+          <h3>Language transformation</h3>
+          <p>We rewrite policy documents and CX journeys for insurers — so customers actually understand.</p>
+          <a href="#insurers" data-route="insurers" class="more">For insurers
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="container"><div class="wave"><svg viewBox="0 0 1200 24" preserveAspectRatio="none" fill="none"><path d="M0 12 Q 25 0, 50 12 T 100 12 T 150 12 T 200 12 T 250 12 T 300 12 T 350 12 T 400 12 T 450 12 T 500 12 T 550 12 T 600 12 T 650 12 T 700 12 T 750 12 T 800 12 T 850 12 T 900 12 T 950 12 T 1000 12 T 1050 12 T 1100 12 T 1150 12 T 1200 12" stroke="rgba(14,42,71,0.30)" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg></div></div>
+
+  <section style="padding: 80px 0">
+    <div class="container" style="display:flex; flex-direction:column; gap:40px;">
+      <div class="sec-head">
+        <div class="eyebrow">In customer language</div>
+        <h2 class="title">This is what we mean by &ldquo;jargon-free&rdquo;.</h2>
+        <p class="lead">Three lines pulled from real policies. Same meaning. Different respect for your time.</p>
+      </div>
+      <div>
+        <div class="jargon-row">
+          <div class="from"><div class="label">Policy says</div><div class="text">&ldquo;The Insured shall intimate the Insurer of any loss or damage within seven (7) days of occurrence, failing which the claim may be repudiated.&rdquo;</div></div>
+          <div class="arrow"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F26B3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+          <div class="to"><div class="label">We mean</div><div class="text">Tell us within a week. Even a WhatsApp ping counts.</div></div>
+        </div>
+        <div class="jargon-row">
+          <div class="from"><div class="label">Policy says</div><div class="text">&ldquo;Sub-limits and co-payment shall apply on the sum insured for room rent, ICU charges, and ailment-specific procedures as specified in the policy schedule.&rdquo;</div></div>
+          <div class="arrow"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F26B3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+          <div class="to"><div class="label">We mean</div><div class="text">Your hospital cover has caps on room and some treatments. We list them on page 1.</div></div>
+        </div>
+        <div class="jargon-row">
+          <div class="from"><div class="label">Policy says</div><div class="text">&ldquo;The grievance redressal mechanism may be invoked in accordance with the IRDAI regulations notified from time to time.&rdquo;</div></div>
+          <div class="arrow"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F26B3A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+          <div class="to"><div class="label">We mean</div><div class="text">If something goes wrong with your claim, we&rsquo;ll fight it for you. For free.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section sunken">
+    <div class="container" style="display:flex; flex-direction:column; gap:32px;">
+      <div class="sec-head">
+        <div class="eyebrow">How it works</div>
+        <h2 class="title">No paperwork tricks. Just four steps.</h2>
+      </div>
+      <div>
+        <div class="step-row">
+          <div class="step-num">01</div>
+          <div class="step-body">
+            <h3>You ping us.</h3>
+            <p>WhatsApp, call, or the form below. Mention your language. That&rsquo;s it for now.</p>
+          </div>
+          <div class="step-ico">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0E2A47" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+        </div>
+        <div class="step-row">
+          <div class="step-num">02</div>
+          <div class="step-body">
+            <h3>We read what you have.</h3>
+            <p>Existing policy, claim documents, hospital bill — whatever you send. We translate.</p>
+          </div>
+          <div class="step-ico">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0E2A47" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg>
+          </div>
+        </div>
+        <div class="step-row">
+          <div class="step-num">03</div>
+          <div class="step-body">
+            <h3>We sit with you.</h3>
+            <p>On the call, the visit, the hospital, the insurer&rsquo;s office. Real humans, not a portal.</p>
+          </div>
+          <div class="step-ico">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0E2A47" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M12 5 9.04 7.96a2.17 2.17 0 0 0 0 3.08v0c.82.82 2.13.85 3 .07l2.07-1.9a2.82 2.82 0 0 1 3.79 0l2.96 2.66"/><path d="m18 15-2-2"/><path d="m15 18-2-2"/></svg>
+          </div>
+        </div>
+        <div class="step-row">
+          <div class="step-num">04</div>
+          <div class="step-body">
+            <h3>You only pay if we deliver.</h3>
+            <p>Claim approved, plan switched, or money saved — then we invoice. No retainers.</p>
+          </div>
+          <div class="step-ico">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0E2A47" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container"><div class="wave"><svg viewBox="0 0 1200 24" preserveAspectRatio="none" fill="none"><path d="M0 12 Q 25 0, 50 12 T 100 12 T 150 12 T 200 12 T 250 12 T 300 12 T 350 12 T 400 12 T 450 12 T 500 12 T 550 12 T 600 12 T 650 12 T 700 12 T 750 12 T 800 12 T 850 12 T 900 12 T 950 12 T 1000 12 T 1050 12 T 1100 12 T 1150 12 T 1200 12" stroke="rgba(14,42,71,0.30)" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg></div></div>
+
+  <section style="padding: 64px 0">
+    <div class="container">
+      <div class="quote-block navy">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#F26B3A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2H4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h2c0 4-2 6-3 6"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2h-4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h2c0 4-2 6-3 6"/></svg>
+        <blockquote>&ldquo;I was about to give up on my mother&rsquo;s hospital claim — three months of forms. Offbeat got it cleared in eleven days, and explained every line to me in Marathi.&rdquo;</blockquote>
+        <div class="quote-author">
+          <div class="avatar">AK</div>
+          <div>
+            <div class="quote-name">Anand Kulkarni</div>
+            <div class="quote-role">Pune · Health claim, ₹4.2 lakh</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding: 64px 0 96px">
+    <div class="container">
+      <div class="cta-band">
+        <div style="display:flex; flex-direction:column; gap:8px; max-width:560px;">
+          <h3>Ready to make insurance make sense?</h3>
+          <p>A 20-minute call. In English, Hindi or Marathi. Free.</p>
+        </div>
+        <a href="#contact" data-route="contact" class="btn btn-primary btn-lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Book a call
+        </a>
+      </div>
+    </div>
+  </section>
+
+</section>
+
+<!-- ============================ INDIVIDUALS ============================ -->
+<section class="page" id="individuals">
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="eyebrow">For individuals</div>
+      <h1>Pick better. Claim faster. Argue less.</h1>
+      <p class="lead">Three services for individuals and families. Independent of any insurer. Available in English, Hindi and Marathi.</p>
+    </div>
+  </section>
+
+  <section style="padding: 32px 0 80px">
+    <div class="container">
+      <div class="grid-3">
+
+        <div class="service-card">
+          <img src="assets/illus-selection.svg" alt="" style="height:80px; align-self:flex-start;">
+          <div style="display:flex; align-items:center; gap:8px;">
+            <h3>Need-based selection</h3>
+            <span class="tag-chip">Most ask for this</span>
+          </div>
+          <div class="bullets">
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#259B8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg>Compare 12+ insurers side-by-side</div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#259B8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg>We take zero commission from insurers</div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#259B8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg>Renewal reminders for the life of the policy</div>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <img src="assets/illus-claim.svg" alt="" style="height:80px; align-self:flex-start;">
+          <div style="display:flex; align-items:center; gap:8px;">
+            <h3>Claim assistance</h3>
+            <span class="tag-chip">Highest-impact</span>
+          </div>
+          <div class="bullets">
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#259B8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg>Motor · Health · Marine · Property</div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#259B8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg>End-to-end paperwork</div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#259B8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg>Repudiated claim? We re-open it</div>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <img src="assets/illus-b2b.svg" alt="" style="height:80px; align-self:flex-start;">
+          <div style="display:flex; align-items:center; gap:8px;">
+            <h3>Policy translation</h3>
+            <span class="tag-chip">New</span>
+          </div>
+          <div class="bullets">
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#259B8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg>We read your policy line by line</div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#259B8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg>Plain-English summary, 1 page</div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#259B8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg>You finally know what you bought</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section sunken">
+    <div class="container" style="display:flex; flex-direction:column; gap:24px;">
+      <div class="sec-head">
+        <div class="eyebrow">What we cover</div>
+        <h2 class="title">General Insurance — start to finish.</h2>
+      </div>
+      <div class="grid-4">
+        <div class="cat-card">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D8552A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M5 17h-2v-6l2-5h9l4 5h2a2 2 0 0 1 2 2v4h-2"/></svg></div>
+          <div class="name">Motor</div><div class="sub">Private + commercial</div>
+        </div>
+        <div class="cat-card">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D8552A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v6a4 4 0 0 0 8 0V3"/><path d="M6 3H3v3"/><path d="M14 3h3v3"/><path d="M10 13v4a4 4 0 0 0 8 0v-1"/><circle cx="18" cy="16" r="2"/></svg></div>
+          <div class="name">Health</div><div class="sub">Individual + family floater</div>
+        </div>
+        <div class="cat-card">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D8552A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div class="name">Property</div><div class="sub">Home, shop, fire</div>
+        </div>
+        <div class="cat-card">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D8552A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><path d="M20 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/></svg></div>
+          <div class="name">Travel + others</div><div class="sub">Marine, personal accident</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding: 72px 0">
+    <div class="container">
+      <div class="quote-block orange">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#F26B3A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2H4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h2c0 4-2 6-3 6"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2h-4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h2c0 4-2 6-3 6"/></svg>
+        <blockquote>&ldquo;The agent sold us a &lsquo;comprehensive&rsquo; plan that didn&rsquo;t cover my dad&rsquo;s diabetes. Offbeat caught it on page 11. We switched. Now it&rsquo;s covered.&rdquo;</blockquote>
+        <div class="quote-author">
+          <div class="avatar">PD</div>
+          <div>
+            <div class="quote-name">Priya Deshmukh</div>
+            <div class="quote-role">Aurangabad · Health selection</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding: 32px 0 96px">
+    <div class="container" style="display:flex; justify-content:center;">
+      <a href="#contact" data-route="contact" class="btn btn-primary btn-lg">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Talk to us in your language
+      </a>
+    </div>
+  </section>
+
+</section>
+
+<!-- ============================ INSURERS ============================ -->
+<section class="page" id="insurers">
+
+  <section class="ins-hero">
+    <div class="container">
+      <div class="row">
+        <div style="display:flex; flex-direction:column; gap:20px;">
+          <div class="eyebrow" style="color: var(--color-teal-500);">For Insurers</div>
+          <h1>Help customers actually <span class="ok">understand</span> your product.</h1>
+          <p class="lead">We rewrite your policies, emails, and CX journeys in customer language — so renewal rates go up, grievances go down, and the regulator stays calm.</p>
+          <div style="display:flex; gap:12px; margin-top:8px; flex-wrap:wrap;">
+            <a href="#contact" data-route="contact" class="btn btn-primary btn-lg">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+              Request a sample audit
+            </a>
+            <a href="#" style="font-weight:700; font-size:15px; color:#fff; text-decoration: underline; text-underline-offset:4px; display:inline-flex; align-items:center; gap:8px; padding:12px 0;">
+              Or download our 1-page brief
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="ins-sample">
+          <div class="lab teal">Sample audit · before</div>
+          <div class="before">&ldquo;In the event of an exigency necessitating hospitalization, the Insured Person shall procure pre-authorization from the TPA at least 72 hours prior to admission.&rdquo;</div>
+          <div class="div"></div>
+          <div class="lab orange">After</div>
+          <div class="after">Planning a hospital stay? Get our okay 3 days before you go in. Call 1800-XX-XX or use the app.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding: 96px 0;">
+    <div class="container" style="display:flex; flex-direction:column; gap:40px;">
+      <div class="sec-head">
+        <div class="eyebrow">Two practices</div>
+        <h2 class="title">CX-journey + language transformation.</h2>
+        <p class="lead">We run both as a single engagement or separately, depending on what your team needs first.</p>
+      </div>
+      <div class="grid-2">
+
+        <div class="biz-card">
+          <div class="row-ico">
+            <div class="ico-wrap">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M12 5 9.04 7.96a2.17 2.17 0 0 0 0 3.08v0c.82.82 2.13.85 3 .07l2.07-1.9a2.82 2.82 0 0 1 3.79 0l2.96 2.66"/><path d="m18 15-2-2"/><path d="m15 18-2-2"/></svg>
+            </div>
+            <span class="acc-pill b2b">CX</span>
+          </div>
+          <h3>CX-journey simplification</h3>
+          <p>Map your policyholder&rsquo;s full lifecycle — issuance, renewal, claim, grievance. We audit every touchpoint and rewrite the messy ones.</p>
+          <div class="bullets">
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#259B8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg>Journey maps + heatmaps</div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#259B8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg>IVR + chatbot script review</div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#259B8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg>Email + SMS rewrites</div>
+          </div>
+        </div>
+
+        <div class="biz-card">
+          <div class="row-ico">
+            <div class="ico-wrap">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1E7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+            </div>
+            <span class="acc-pill b2b">Language</span>
+          </div>
+          <h3>Language transformation</h3>
+          <p>A documented voice for your brand. Plain-English templates for policies, claim letters, and grievance responses. Hindi + Marathi versions, expertly translated.</p>
+          <div class="bullets">
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#259B8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg>Voice + style guide</div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#259B8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg>Plain-English policy template</div>
+            <div class="b"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#259B8E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px;"><path d="m5 13 4 4L19 7"/></svg>EN / HI / MR triplets</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section style="padding: 32px 0 96px;">
+    <div class="container">
+      <div class="cta-band teal">
+        <div style="display:flex; flex-direction:column; gap:8px; max-width:600px;">
+          <h3 style="font-size: 30px;">Get a free 5-page audit of one policy document.</h3>
+          <p>Send us one policy. We send back a marked-up rewrite. No catch.</p>
+        </div>
+        <a href="#contact" data-route="contact" class="btn btn-primary btn-lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+          Request audit
+        </a>
+      </div>
+    </div>
+  </section>
+
+</section>
+
+<!-- ============================ ABOUT ============================ -->
+<section class="page" id="about">
+
+  <section style="padding: 80px 0 48px;">
+    <div class="container" style="max-width:760px; display:flex; flex-direction:column; gap:16px;">
+      <div class="eyebrow">About us</div>
+      <h1 style="font-family: var(--font-display); font-weight: 700; font-size: clamp(44px, 6vw, 60px); letter-spacing: -0.025em; line-height: 1.05; color: var(--color-navy-800); margin: 0;">Bridge the gap. That&rsquo;s the whole job.</h1>
+      <p style="font-size: 19px; color: var(--color-ink-soft); line-height: 1.55; margin: 0;">Offbeat Service is a small consultancy based in Maharashtra. We came out of fifteen years inside the general insurance industry — long enough to be angry about how it talks to customers, and short enough to still believe it can be fixed.</p>
+    </div>
+  </section>
+
+  <section style="padding: 40px 0 80px;">
+    <div class="container">
+      <div class="grid-3">
+        <div class="value-card">
+          <div class="num">01</div>
+          <h3>We don&rsquo;t sell policies.</h3>
+          <p>We&rsquo;re not an agent. We never earn commission. You pay us a small fee, and that&rsquo;s it — so our advice is on your side.</p>
+        </div>
+        <div class="value-card">
+          <div class="num">02</div>
+          <h3>We speak your language.</h3>
+          <p>Literally. English, Hindi, Marathi — and a fourth one we keep working on: plain. Plain is the hardest.</p>
+        </div>
+        <div class="value-card">
+          <div class="num">03</div>
+          <h3>We don&rsquo;t disappear after.</h3>
+          <p>Renewal time, hospital admission, an angry email from the insurer — we stay reachable. WhatsApp is fine.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding: 32px 0 80px;">
+    <div class="container">
+      <div class="quote-block navy">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#F26B3A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2H4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h2c0 4-2 6-3 6"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.75-2-2-2h-4c-1.25 0-2 .75-2 2v6c0 1.25.75 2 2 2h2c0 4-2 6-3 6"/></svg>
+        <blockquote>&ldquo;We want to humanise insurance language. We want transparency to be the default — not a feature you have to ask for.&rdquo;</blockquote>
+        <div class="quote-author">
+          <div class="avatar">TF</div>
+          <div>
+            <div class="quote-name">The founders</div>
+            <div class="quote-role">Offbeat Service</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section sunken tight">
+    <div class="container">
+      <div class="grid-4">
+        <div class="stat"><div class="n">1,200+</div><div class="l">policies decoded</div></div>
+        <div class="stat"><div class="n">94%</div><div class="l">claim success rate</div></div>
+        <div class="stat"><div class="n">₹0</div><div class="l">commission from insurers — ever</div></div>
+        <div class="stat"><div class="n">3</div><div class="l">languages spoken at the office</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding: 64px 0 96px;">
+    <div class="container" style="display:flex; justify-content:center;">
+      <a href="#contact" data-route="contact" class="btn btn-primary btn-lg">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Start a conversation
+      </a>
+    </div>
+  </section>
+
+</section>
+
+<!-- ============================ CONTACT ============================ -->
+<section class="page" id="contact">
+
+  <section style="padding: 72px 0 32px;">
+    <div class="container" style="max-width:760px; display:flex; flex-direction:column; gap:16px;">
+      <div class="eyebrow">Contact</div>
+      <h1 style="font-family: var(--font-display); font-weight: 700; font-size: clamp(44px, 6vw, 56px); letter-spacing: -0.025em; line-height: 1.05; color: var(--color-navy-800); margin: 0;">Tell us a little. We&rsquo;ll take it from there.</h1>
+      <p style="font-size: 18px; color: var(--color-ink-soft); line-height: 1.55; margin: 0;">Or skip the form — WhatsApp is faster, and we reply in your language.</p>
+    </div>
+  </section>
+
+  <section style="padding: 24px 0 96px;">
+    <div class="container">
+      <div class="contact-grid">
+
+        <form class="form-card" id="contact-form" onsubmit="onSubmit(event)">
+          <div class="form-grid">
+            <div>
+              <label class="form-label" for="cf-name">Full name</label>
+              <input class="form-input" id="cf-name" placeholder="Your name" required>
+            </div>
+            <div>
+              <label class="form-label" for="cf-phone">Phone / WhatsApp</label>
+              <input class="form-input" id="cf-phone" type="tel" placeholder="+91 98XXX XXXXX" required>
+            </div>
+            <div>
+              <label class="form-label" for="cf-type">You are</label>
+              <select class="form-select" id="cf-type">
+                <option value="individual">Individual / family</option>
+                <option value="corporate">Insurance company / corporate</option>
+              </select>
+            </div>
+            <div>
+              <label class="form-label" for="cf-need">Primary need</label>
+              <select class="form-select" id="cf-need">
+                <option value="claim">Claim help — settlement support</option>
+                <option value="selection">Need-based plan selection</option>
+                <option value="b2b">B2B consulting (insurers)</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="form-label">Preferred language for consultation</label>
+            <div class="lang-pills">
+              <label><input type="radio" name="lang" value="english" checked><span class="dot"></span>English</label>
+              <label><input type="radio" name="lang" value="hindi"><span class="dot"></span><span lang="hi">हिंदी</span></label>
+              <label><input type="radio" name="lang" value="marathi"><span class="dot"></span><span lang="mr">मराठी</span></label>
+            </div>
+          </div>
+
+          <div>
+            <label class="form-label" for="cf-msg">Tell us what you need</label>
+            <textarea class="form-input" id="cf-msg" rows="4" placeholder="A few lines about your situation — we&rsquo;ll take it from there."></textarea>
+          </div>
+
+          <div class="form-bottom">
+            <div class="note">We never share your details with insurers or third parties without your consent.</div>
+            <button type="submit" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+              Send my details
+            </button>
+          </div>
+        </form>
+
+        <div class="form-success" id="form-success" style="display:none;">
+          <div class="ico-bubble">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#259B8E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+          </div>
+          <h3>We&rsquo;ll be in touch — usually within a day.</h3>
+          <p style="margin:0; color: var(--color-ink-soft);">Or WhatsApp us right now if it&rsquo;s urgent.</p>
+          <a class="btn btn-whatsapp" href="#">
+            <img src="assets/whatsapp.svg" alt="" style="width:16px; height:16px; filter: brightness(0) invert(1);">
+            Open WhatsApp
+          </a>
+          <button class="btn btn-ghost" type="button" onclick="resetForm()">Send another message</button>
+        </div>
+
+        <div class="contact-side">
+          <div class="reach-card">
+            <h3>Reach us directly</h3>
+            <div style="display:flex; flex-direction:column; gap:12px;">
+              <a href="tel:+919833720840"><span class="ico-tile"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>+91 98337 20840</a>
+              <a href="mailto:hello@offbeatservice.com"><span class="ico-tile"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="m22 6-10 7L2 6"/></svg></span>hello@offbeatservice.com</a>
+              <a href="#"><span class="ico-tile"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 7-8 12-8 12s-8-5-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2"/></svg></span>Pune, Maharashtra</a>
+            </div>
+            <a class="btn btn-whatsapp" href="#" style="justify-content:center;">
+              <img src="assets/whatsapp.svg" alt="" style="width:16px; height:16px; filter: brightness(0) invert(1);">
+              Open WhatsApp
+            </a>
+          </div>
+          <div class="hours-card">
+            <div class="lab">Office hours</div>
+            <div class="h">Mon — Sat · 10am to 7pm IST</div>
+            <div class="s">We&rsquo;ll WhatsApp back on Sundays too, just slower.</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="grid">
+      <div class="col brand">
+        <img src="assets/logo-white.svg" alt="" style="height:32px; align-self:flex-start;">
+        <p>We humanise insurance. Independent advisory for individuals, plain-language consulting for insurers.</p>
+        <span class="lang-badge sm inverse"><span class="l active">EN</span><span class="sep">|</span><span class="l">HI</span><span class="sep">|</span><span class="l">MR</span></span>
+      </div>
+      <div class="col">
+        <h6>Services</h6>
+        <a href="#">Claim assistance</a>
+        <a href="#">Plan selection</a>
+        <a href="#">Policy translation</a>
+        <a href="#">B2B consulting</a>
+      </div>
+      <div class="col">
+        <h6>Company</h6>
+        <a href="#about" data-route="about">About</a>
+        <a href="#individuals" data-route="individuals">How it works</a>
+        <a href="#insurers" data-route="insurers">For insurers</a>
+        <a href="#contact" data-route="contact">Contact</a>
+      </div>
+      <div class="col reach">
+        <h6>Reach us</h6>
+        <a href="tel:+919833720840"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+91 98337 20840</a>
+        <a href="mailto:hello@offbeatservice.com"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="m22 6-10 7L2 6"/></svg>hello@offbeatservice.com</a>
+        <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 7-8 12-8 12s-8-5-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="2"/></svg>Pune, Maharashtra</a>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="#fff"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 1 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="legal">
+      <div>© 2026 Offbeat Service. IRDAI-licensed advisory.</div>
+      <div style="display:flex; gap:18px;"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">IRDAI Disclosure</a></div>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp FAB -->
+<div class="wa-wrap" id="wa-wrap">
+  <div class="wa-tooltip" id="wa-tooltip">Chat — EN · HI · MR</div>
+  <div class="wa-panel">
+    <div class="head">
+      <div class="av"><img src="assets/logo-mark.svg" alt=""></div>
+      <div style="flex:1;">
+        <div class="name">Offbeat Service</div>
+        <div class="sub">Typically replies in minutes</div>
+      </div>
+    </div>
+    <div class="body">
+      <div class="bubble">
+        <div class="greeting" id="wa-greeting">Hi 👋</div>
+        <div id="wa-sub" style="margin-top:4px;">Ask us anything about your policy.</div>
+      </div>
+    </div>
+    <div class="actions">
+      <div class="wa-lang-pills">
+        <button class="active" data-lang="en">English</button>
+        <button class="deva" data-lang="hi" lang="hi">हिंदी</button>
+        <button class="deva" data-lang="mr" lang="mr">मराठी</button>
+      </div>
+      <a class="btn btn-whatsapp btn-sm" id="wa-cta" href="https://wa.me/919833720840" target="_blank" rel="noopener" style="justify-content:center;">
+        <img src="assets/whatsapp.svg" alt="" style="width:16px; height:16px; filter: brightness(0) invert(1);">
+        <span id="wa-cta-label">Open WhatsApp</span>
+      </a>
+    </div>
+  </div>
+  <button class="wa-fab" id="wa-fab" aria-label="Open WhatsApp chat">
+    <img src="assets/whatsapp.svg" alt="">
+  </button>
+</div>
+
+<script>
+  // --- Page routing ---------------------------------------------------------
+  function setRoute(name) {
+    document.querySelectorAll('.page').forEach(p => p.classList.toggle('active', p.id === name));
+    document.querySelectorAll('header.site nav a').forEach(a => a.classList.toggle('active', a.dataset.route === name));
+    document.querySelector('.mobile-menu').classList.remove('open');
+    window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
+    if (location.hash !== '#' + name) history.replaceState(null, '', '#' + name);
+  }
+  document.addEventListener('click', e => {
+    const t = e.target.closest('[data-route]');
+    if (!t) return;
+    e.preventDefault();
+    setRoute(t.dataset.route);
+  });
+  // Initial route from hash
+  const initial = (location.hash || '#home').slice(1);
+  if (['home','individuals','insurers','about','contact'].includes(initial)) setRoute(initial);
+
+  // --- WhatsApp FAB --------------------------------------------------------
+  const waWrap = document.getElementById('wa-wrap');
+  document.getElementById('wa-fab').addEventListener('click', () => waWrap.classList.toggle('open'));
+  const waCopy = {
+    en: { hi: 'Hi 👋', sub: 'Ask us anything about your policy.', cta: 'Open WhatsApp', tt: 'Chat — EN · HI · MR' },
+    hi: { hi: 'नमस्ते 👋', sub: 'अपनी पॉलिसी के बारे में कुछ भी पूछिए।', cta: 'WhatsApp खोलें', tt: 'चैट — EN · HI · MR' },
+    mr: { hi: 'नमस्कार 👋', sub: 'तुमच्या पॉलिसीबद्दल काहीही विचारा.', cta: 'WhatsApp उघडा', tt: 'चॅट — EN · HI · MR' },
+  };
+  document.querySelectorAll('.wa-lang-pills button').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const lang = btn.dataset.lang;
+      document.querySelectorAll('.wa-lang-pills button').forEach(b => b.classList.toggle('active', b === btn));
+      document.getElementById('wa-greeting').textContent = waCopy[lang].hi;
+      document.getElementById('wa-sub').textContent = waCopy[lang].sub;
+      document.getElementById('wa-cta-label').textContent = waCopy[lang].cta;
+      document.getElementById('wa-tooltip').textContent = waCopy[lang].tt;
+      document.getElementById('wa-greeting').setAttribute('lang', lang);
+      document.getElementById('wa-sub').setAttribute('lang', lang);
+    });
+  });
+
+  // --- Contact form --------------------------------------------------------
+  function onSubmit(e) {
+    e.preventDefault();
+    document.getElementById('contact-form').style.display = 'none';
+    document.getElementById('form-success').style.display = 'flex';
+  }
+  function resetForm() {
+    document.getElementById('contact-form').reset();
+    document.getElementById('contact-form').style.display = 'flex';
+    document.getElementById('form-success').style.display = 'none';
+  }
+</script>
+
+</body>
+</html>

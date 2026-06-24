@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408 96" fill="none" role="img" aria-label="OffBeat Service">
+  <!-- shield mark (on dark) -->
+  <path d="M16 20 C30 20 40 17 48 11 C56 17 66 20 80 20 L80 46 C80 66 66 80 48 87 C30 80 16 66 16 46 Z" fill="#1F4C78" stroke="#FFFFFF" stroke-width="2.5"/>
+  <path d="M26 57 L37 57 L43 47 L49 62 L57 36 L67 31" stroke="#7FC7A1" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="67" cy="31" r="4.6" fill="#7FC7A1"/>
+  <!-- wordmark -->
+  <text x="100" y="59" font-family="Montserrat, 'Helvetica Neue', Arial, sans-serif" font-weight="700" font-size="36" fill="#FFFFFF" letter-spacing="-0.6">OffBeat</text>
+  <text x="252" y="59" font-family="Montserrat, 'Helvetica Neue', Arial, sans-serif" font-weight="600" font-size="36" fill="#FFFFFF" letter-spacing="-0.6">Service</text>
+</svg>

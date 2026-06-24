@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" fill="none">
+  <g stroke="#FAF6EF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M8 48 Q 24 16, 40 40 T 72 40"></path>
+  </g>
+  <circle cx="72" cy="40" r="5" fill="#F26B3A"></circle>
+  <text x="94" y="48" font-family="Montserrat, &#39;Helvetica Neue&#39;, Arial, sans-serif" font-weight="700" font-size="30" fill="#FAF6EF" letter-spacing="-0.5">offbeat</text>
+  <text x="218" y="48" font-family="Montserrat, &#39;Helvetica Neue&#39;, Arial, sans-serif" font-weight="500" font-size="30" fill="#FAF6EF" letter-spacing="-0.5" opacity="0.85">service</text>
+</svg>
